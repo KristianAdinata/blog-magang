@@ -1,0 +1,81 @@
+Bertemu Mentor Dago untuk Pertama Kali|Meeting the Dago Mentor for the First Time
+Mengenal Node ESP32 di Living Lab|Getting to Know the ESP32 Nodes
+Menulis Kode untuk Enam Node ESP32|Writing Code for Six ESP32 Nodes
+Menyelaraskan Rencana Bersama Mentor|Aligning Plans with the Mentors
+Menjalankan SOP Living Lab|Following the Living Lab SOP
+Belajar Kode Multi-Hop dengan Bantuan AI|Learning Multi-Hop Code with AI
+Mengunggah Kode ke Setiap Node|Uploading Code to Every Node
+Menelusuri Alur Kode ESP32|Tracing the ESP32 Code Flow
+Menyiapkan Alat Uji Jaringan|Preparing Network Testing Equipment
+Menguji Alur Multi-Hop dan Parameter|Testing the Multi-Hop Flow and Parameters
+Evaluasi Progres dan Batasan Raspberry Pi|Reviewing Progress and Raspberry Pi Limits
+Memperbaiki Perhitungan QoS|Correcting the QoS Calculations
+Membahas Rencana Industri dengan Mentor|Discussing Industry Plans with the Mentor
+Melaporkan Kendala di Living Lab|Reporting Living Lab Challenges
+Piket Living Lab dan Perbaikan QoS|Living Lab Duty and QoS Fixes
+Menentukan Arah Kerja Magang|Defining the Internship Work Plan
+Perhitungan QoS Berhasil Dibenahi|Getting the QoS Calculations Right
+Mengumpulkan Data QoS ke Raspberry Pi|Collecting QoS Data on the Raspberry Pi
+Mengukur Ikan dan Melaporkan Progres|Measuring Fish and Reporting Progress
+Meninjau Data QoS dan Membersihkan Kolam|Reviewing QoS Data and Cleaning the Pond
+Survei Tanaman Selada di Kintamani|Surveying Lettuce Plants in Kintamani
+Monitoring dan Evaluasi Magang|Internship Monitoring and Evaluation
+Menyusun Proposal Magang|Preparing the Internship Proposal
+Membagikan Temuan Survei Selada|Sharing Findings from the Lettuce Survey
+Piket, Konten, dan Proposal|Lab Duty, Content, and the Proposal
+Proposal Disetujui, Dashboard Dimulai|Proposal Approved, Dashboard Work Begins
+Akses Jarak Jauh dan Bibit Ikan Baru|Remote Access and New Fish Fry
+Melaporkan Progres kepada Mentor|Reporting Progress to the Mentors
+Memahami Tujuan Dashboard Jaringan|Understanding the Network Dashboard
+Menentukan Parameter QoS untuk Dipantau|Choosing QoS Parameters to Monitor
+Memetakan Link pada Jaringan ESP32|Mapping Links in the ESP32 Network
+Merancang Informasi Monitoring yang Ringkas|Designing Concise Monitoring Information
+Menyusun Gambaran Umum Dashboard|Outlining the Dashboard
+Membaca Struktur Data QoS|Reading the QoS Data Structure
+Memilih Kolom untuk Analisis Link|Choosing Columns for Link Analysis
+Menyiapkan Data untuk Visualisasi|Preparing Data for Visualization
+Memeriksa Timestamp dan Link ID|Checking Timestamps and Link IDs
+Meninjau Data QoS dan Memulai Poster|Reviewing QoS Data and Starting the Poster
+Menata Dashboard dan Melanjutkan Poster|Planning the Dashboard and Continuing the Poster
+Merancang Alur Dashboard dan Poster Seminar|Planning the Dashboard Flow and Seminar Poster
+Menentukan Tiga Bagian Utama Dashboard|Defining the Dashboard's Three Main Sections
+Menghubungkan QoS dengan Status Link|Connecting QoS Values to Link Status
+Open House Living Lab dan Rancangan Awal Dashboard|Living Lab Open House and the First Dashboard Layout
+Mendesain Identitas dan Header Dashboard|Designing the Dashboard Header
+Menata Tabel Status QoS|Designing the QoS Status Table
+Merancang Indikator Kualitas Link|Designing Link Quality Indicators
+Menyusun Analisis Stabilitas Link|Planning Link Stability Analysis
+Merancang Grafik Riwayat QoS|Designing the QoS History Chart
+Menyiapkan Proyek Dashboard Python|Setting Up the Python Dashboard Project
+Menghubungkan Data QoS ke Dashboard|Loading QoS Data into the Dashboard
+Mengolah Data dan Merevisi Poster|Processing Data and Revising the Poster
+Membangun Tabel Status QoS dan Menerbitkan Poster|Building the QoS Status Table and Publishing the Poster
+Merapikan Tampilan Monitoring Real-Time|Refining the Real-Time Monitoring View
+Menentukan Ambang Klasifikasi QoS|Defining QoS Classification Thresholds
+Klasifikasi Latency dan Wi-Fi Living Lab yang Mati|Classifying Latency and Fixing the Living Lab Wi-Fi
+Mengklasifikasikan Jitter dan Packet Loss|Classifying Jitter and Packet Loss
+Mengklasifikasikan Kekuatan Sinyal RSSI|Classifying RSSI Signal Strength
+Menggabungkan Status QoS dan Mendampingi Open House Semestawan|Combining QoS Status and Supporting Semestawan's Open House
+Mulai Menyiapkan Open House QoS Monitoring|Starting Preparations for the QoS Monitoring Open House
+Menyusun Materi Open House dan Data Riwayat|Preparing Open House Material and Historical Data
+Merapikan Grafik, Presentasi, dan Piket Living Lab|Refining Charts, Rehearsing, and Performing Living Lab Duty
+Menyiapkan Demonstrasi Status QoS|Preparing the QoS Status Demonstration
+Pengecekan Akhir Open House|Final Open House Check
+Mengadakan Open House QoS Monitoring|Hosting the QoS Monitoring Open House
+Menentukan Cara Mengukur Stabilitas Link|Defining How to Measure Link Stability
+Menghitung Rata-Rata, Minimum, dan Maksimum QoS|Calculating QoS Averages, Minimums, and Maximums
+Mengukur Variasi Data dengan Deviasi Standar|Measuring Variation with Standard Deviation
+Menemukan Link Paling Stabil dan Bermasalah|Finding the Most Stable and Problematic Links
+Menyatukan Analisis Stabilitas ke Dashboard|Integrating Stability Analysis into the Dashboard
+Menguji Tiga Bagian Utama Dashboard|Testing the Dashboard's Three Main Sections
+Memvalidasi Dashboard terhadap Data Sumber|Validating the Dashboard Against Source Data
+Menguji Klasifikasi dan Menyempurnakan Dashboard|Testing Classification and Refining the Dashboard
+Menguji Ulang Fitur yang Terintegrasi|Retesting Integrated Dashboard Features
+Meninjau Seluruh Fitur Dashboard|Reviewing Every Dashboard Feature
+Merapikan Struktur Kode Dashboard|Cleaning Up the Dashboard Code
+Menulis Panduan Penggunaan Dashboard|Writing the Dashboard User Guide
+Menyimulasikan Alur Penggunaan Dashboard|Simulating the Dashboard Workflow
+Menuntaskan Dashboard dan Materi Laporan|Finalizing the Dashboard and Report Materials
+Menjalankan Piket Rutin Living Lab|Performing Regular Living Lab Duty
+Menjalankan Piket Rutin Living Lab|Performing Regular Living Lab Duty
+Menjalankan Piket Rutin Living Lab|Performing Regular Living Lab Duty

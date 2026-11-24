@@ -1,0 +1,488 @@
+[
+  {
+    "id": 1,
+    "date": "2026-08-26",
+    "title_id": "MAGANG DAY 1",
+    "body_id": "pertemuan pertama magang dengan mentor dago"
+  },
+  {
+    "id": 2,
+    "date": "2026-08-27",
+    "title_id": "MAGANG DAY 2",
+    "body_id": "membersihkan area living lab dan mempelajari node esp 32 jaringan multi hop di living lab"
+  },
+  {
+    "id": 3,
+    "date": "2026-08-28",
+    "title_id": "MAGANG DAY 3",
+    "body_id": "mencoba membuat kode pada keenam node esp32 pada jaringan multi hop living lab"
+  },
+  {
+    "id": 4,
+    "date": "2026-08-31",
+    "title_id": "MAGANG DAY 4",
+    "body_id": "meeting mingguan dengan mentor magang dago dan juga pembimbing living lab"
+  },
+  {
+    "id": 5,
+    "date": "2026-09-01",
+    "title_id": "MAGANG DAY 5",
+    "body_id": "Menjalankan piket rutin hari Selasa di Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, memeriksa tegangan listrik, lalu mengisi checklist SOP Living Lab FTK Undiksha."
+  },
+  {
+    "id": 6,
+    "date": "2026-09-02",
+    "title_id": "MAGANG DAY 6",
+    "body_id": "diskusi dengan AI terkait kode esp32, dan belajar membuat kode pada keenam node esp32 jaringan multi hop living lab"
+  },
+  {
+    "id": 7,
+    "date": "2026-09-03",
+    "title_id": "MAGANG DAY 7",
+    "body_id": "Mengunggah kode ke setiap node dan memastikan alurnya sesuai dengan jaringan multi-hop di Living Lab. Link L1–L5 yang menghubungkan ESP32 menggunakan ESP-NOW; Gateway meneruskan data ke Raspberry Pi melalui MQTT."
+  },
+  {
+    "id": 8,
+    "date": "2026-09-04",
+    "title_id": "MAGANG DAY 8",
+    "body_id": "analisis kode yang telah di upload ke esp32, mengetahui alurnya apakah sudah benar atau ada kesalahan yang tidak sesuai dengan design sistem arsitektur jaringan multi hop yang ada di living lab"
+  },
+  {
+    "id": 9,
+    "date": "2026-09-07",
+    "title_id": "MAGANG DAY 9",
+    "body_id": "mempelajari dan menganalisis alat yang akan di pakai untuk melakukan testing jaringan multi hop di living lab dan juga lapangan undiksha"
+  },
+  {
+    "id": 10,
+    "date": "2026-09-08",
+    "title_id": "MAGANG DAY 10",
+    "body_id": "Menguji kode ESP32 pada jaringan multi-hop. Alur pengiriman datanya sudah benar, tetapi perhitungan beberapa parameter masih perlu dibenahi, sehingga aku melanjutkan analisis alat yang akan digunakan untuk pengujian. Seperti setiap hari Selasa, aku juga menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 11,
+    "date": "2026-09-09",
+    "title_id": "MAGANG DAY 11",
+    "body_id": "meeting mingguan dengan pembimbing living lab, membahasa progress report dan kondisi living lab terutama raspi yang tidak boleh di gunakan untuk membuat dashboard monitoring"
+  },
+  {
+    "id": 12,
+    "date": "2026-09-10",
+    "title_id": "MAGANG DAY 12",
+    "body_id": "berusaha membenahi perhitungan setiap parameter QoS yang ada pada jaringan multi hop living lab dengan cara berdiskusi dengan AI"
+  },
+  {
+    "id": 13,
+    "date": "2026-09-11",
+    "title_id": "MAGANG DAY 13",
+    "body_id": "meeting dengan mentor dago, membahas progress report dan membas planning industri dago"
+  },
+  {
+    "id": 14,
+    "date": "2026-09-14",
+    "title_id": "MAGANG DAY 14",
+    "body_id": "meeting dengan mentor dago dan pembimbing living lab untuk menyampaikan progress report dan kendala yang ada di living lab"
+  },
+  {
+    "id": 15,
+    "date": "2026-09-15",
+    "title_id": "MAGANG DAY 15",
+    "body_id": "Menjalankan piket rutin hari Selasa di Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH pada kolam serta hidroponik, lalu mengisi checklist SOP. Setelah itu, aku kembali membenahi perhitungan setiap parameter QoS pada jaringan multi-hop Living Lab."
+  },
+  {
+    "id": 16,
+    "date": "2026-09-16",
+    "title_id": "MAGANG DAY 16",
+    "body_id": "melakukan meeting dengan pembimbing living lab, menyampaikan progress report dan kendala yang ada di living lab, mendiskusikan tentang apa yang harus di lakukan pada saat magang di living lab undiksha"
+  },
+  {
+    "id": 17,
+    "date": "2026-09-17",
+    "title_id": "MAGANG DAY 17",
+    "body_id": "akhirnya berhasil membenahi perhitungan parameter QoS, semua parameter sudah terhitung dengan baik, bahkan termasuk latency"
+  },
+  {
+    "id": 18,
+    "date": "2026-09-18",
+    "title_id": "MAGANG DAY 18",
+    "body_id": "Mengambil data QoS dari jaringan multi-hop di Living Lab. Antar-node ESP32 berkomunikasi melalui ESP-NOW, lalu Gateway mengirim data ke Raspberry Pi melalui MQTT. Data tersebut tersimpan di Raspberry Pi Living Lab FTK Undiksha dan menjadi sumber untuk dashboard monitoring."
+  },
+  {
+    "id": 19,
+    "date": "2026-09-21",
+    "title_id": "MAGANG DAY 19",
+    "body_id": "meeting dengan pembimbing living lab, menyampaikan progress report dan kendala, menguras kolam ikan untuk mengetahui ukuran dan berat dari ikan"
+  },
+  {
+    "id": 20,
+    "date": "2026-09-22",
+    "title_id": "MAGANG DAY 20",
+    "body_id": "Mengevaluasi pengambilan data QoS yang tersimpan di Raspberry Pi, kemudian melanjutkan pengurasan dan pembersihan kolam. Seperti setiap hari Selasa, aku juga menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 21,
+    "date": "2026-09-23",
+    "title_id": "MAGANG DAY 21",
+    "body_id": "melakukan survey tanaman selada di kintamani untuk mengetahui apapun masalah dan kendala yang ada pada tanaman selada di living lab"
+  },
+  {
+    "id": 22,
+    "date": "2026-09-24",
+    "title_id": "MAGANG DAY 22",
+    "body_id": "monev dengan pembimbing sekaligus penguji magang yaitu pak hendra dan juga dengan mentor dago yaitu buk sri"
+  },
+  {
+    "id": 23,
+    "date": "2026-09-25",
+    "title_id": "MAGANG DAY 23",
+    "body_id": "fokus membuat proposal magang"
+  },
+  {
+    "id": 24,
+    "date": "2026-09-28",
+    "title_id": "MAGANG DAY 24",
+    "body_id": "meeting mingguan living lab dengan pak saindra, menyampaikan progress repost dan juga hasil survei selada ke kintamani kemarin"
+  },
+  {
+    "id": 25,
+    "date": "2026-09-29",
+    "title_id": "MAGANG DAY 25",
+    "body_id": "Menjalankan piket rutin hari Selasa di Living Lab dengan membuat konten media sosial, mengecek suhu, TDS, pH, dan voltase, lalu mengisi checklist SOP. Setelah itu, aku menyelesaikan proposal magang dan mengunggah lembar pengesahan untuk meminta TTE."
+  },
+  {
+    "id": 26,
+    "date": "2026-09-30",
+    "title_id": "MAGANG DAY 26",
+    "body_id": "upload proposal magang yang sudah mendapatkan tte, dan bertemu mentor dago untuk bimbingan tentang dashboard yang akan di buat"
+  },
+  {
+    "id": 27,
+    "date": "2026-10-01",
+    "title_id": "MAGANG DAY 27",
+    "body_id": "mampir mencoba magang di kantor dago, mencoba kerja remote akses raspi living lab menggunakan aplikasi tilescale, kemudian mengambil bibit ikan di gerokgak untuk pembubidayaan baru di smart fish living lab"
+  },
+  {
+    "id": 28,
+    "date": "2026-10-02",
+    "title_id": "MAGANG DAY 28",
+    "body_id": "meeting dengan para mentor di dago, menyampaikan progress report dan kendala yang ada di living lab"
+  },
+  {
+    "id": 29,
+    "date": "2026-10-05",
+    "title_id": "Analisis Kebutuhan Dashboard",
+    "body_id": "meeting mingguan living lab dengan pak windu dan pak yudha, menyampaikan progress report dan kendala living lab dan Melakukan pengenalan dan pemahaman terhadap sistem monitoring jaringan yang akan divisualisasikan melalui dashboard. Mempelajari tujuan pembuatan dashboard sebagai media untuk memantau kondisi komunikasi pada jaringan ESP32 multi-hop serta memahami jenis informasi yang perlu ditampilkan agar kondisi jaringan dapat dipantau dengan lebih mudah."
+  },
+  {
+    "id": 30,
+    "date": "2026-10-06",
+    "title_id": "Analisis Kebutuhan Dashboard",
+    "body_id": "Melakukan analisis terhadap kebutuhan informasi yang akan ditampilkan pada dashboard monitoring. Mengidentifikasi parameter Quality of Service (QoS) yang digunakan dalam sistem, meliputi latency, jitter, packet loss, dan RSSI, serta mempelajari fungsi masing-masing parameter dalam menggambarkan kondisi komunikasi jaringan. Seperti setiap hari Selasa, aku juga menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 31,
+    "date": "2026-10-07",
+    "title_id": "Analisis Kebutuhan Dashboard",
+    "body_id": "meeting dengan pembimbing living lab, Mempelajari struktur komunikasi pada jaringan ESP32 multi-hop dan hubungan antar communication link yang digunakan dalam sistem. Mengidentifikasi Link ID yang digunakan pada jaringan serta mempertimbangkan bagaimana setiap link dapat ditampilkan secara terpisah pada dashboard agar pengguna dapat mengetahui kondisi masing-masing link."
+  },
+  {
+    "id": 32,
+    "date": "2026-10-08",
+    "title_id": "Analisis Kebutuhan Dashboard",
+    "body_id": "Menganalisis kebutuhan pengguna terhadap informasi monitoring jaringan yang dapat ditampilkan secara ringkas dan mudah dipahami. Membahas informasi seperti timestamp, Link ID, nilai parameter QoS, serta status kualitas komunikasi yang akan digunakan sebagai bagian dari tampilan monitoring dashboard. Tujuan dashboard adalah menampilkan status kualitas setiap link jaringan multi-hop sebagai hijau (Good), kuning (Fair), atau merah (Poor)."
+  },
+  {
+    "id": 33,
+    "date": "2026-10-09",
+    "title_id": "Analisis Kebutuhan Dashboard",
+    "body_id": "Foto untuk kebutuhan seminar livinglab, Menyusun gambaran umum kebutuhan dashboard berdasarkan hasil analisis sebelumnya. Menentukan fungsi utama dashboard, struktur informasi yang perlu ditampilkan, serta hubungan antara data QoS yang diperoleh dari sistem dengan informasi yang nantinya ditampilkan kepada pengguna."
+  },
+  {
+    "id": 34,
+    "date": "2026-10-12",
+    "title_id": "Analisis dan Persiapan Data QoS",
+    "body_id": "DEMO PROGRESS REPORT, Mempelajari struktur data QoS yang digunakan sebagai sumber data dashboard. Meninjau informasi yang terdapat pada setiap record data, termasuk timestamp, Link ID, source node, destination node, latency, jitter, packet loss, RSSI, throughput, dan LQI untuk menentukan data yang relevan dengan kebutuhan visualisasi."
+  },
+  {
+    "id": 35,
+    "date": "2026-10-13",
+    "title_id": "Analisis dan Persiapan Data QoS",
+    "body_id": "Melakukan identifikasi terhadap kolom data yang digunakan dalam proses monitoring dan klasifikasi kualitas link. Mempelajari hubungan antara data yang diterima dengan informasi yang perlu ditampilkan pada tabel monitoring, grafik histori, serta bagian analisis kualitas komunikasi. Seperti setiap hari Selasa, aku juga menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 36,
+    "date": "2026-10-14",
+    "title_id": "Analisis dan Persiapan Data QoS",
+    "body_id": "Melakukan persiapan struktur data agar dapat digunakan oleh aplikasi dashboard. Menyesuaikan format data yang diperlukan oleh aplikasi serta melakukan pengecekan terhadap format nilai numerik pada parameter QoS agar dapat digunakan dalam proses pengolahan dan visualisasi."
+  },
+  {
+    "id": 37,
+    "date": "2026-10-15",
+    "title_id": "Analisis dan Persiapan Data QoS",
+    "body_id": "Melakukan pemeriksaan terhadap data timestamp dan Link ID yang digunakan pada dashboard. Mengecek konsistensi pencatatan waktu serta memastikan setiap data memiliki identitas link yang dapat digunakan untuk melakukan pemisahan dan analisis data berdasarkan communication link."
+  },
+  {
+    "id": 38,
+    "date": "2026-10-16",
+    "title_id": "Analisis dan Persiapan Data QoS",
+    "body_id": "Melakukan pengecekan keseluruhan struktur data sebelum digunakan pada proses pengembangan dashboard. Meninjau kembali hubungan antara data sumber dengan kebutuhan monitoring serta memastikan parameter QoS yang diperlukan tersedia dan dapat diproses oleh aplikasi. Di sela pekerjaan itu, aku mulai membuat poster untuk seminar QoS Monitoring di Living Lab."
+  },
+  {
+    "id": 39,
+    "date": "2026-10-19",
+    "title_id": "Perancangan Struktur dan Arsitektur Dashboard",
+    "body_id": "Menyusun rancangan struktur halaman utama dashboard berdasarkan kebutuhan monitoring yang telah dianalisis sebelumnya. Menentukan pembagian area informasi agar data monitoring dapat ditampilkan secara terstruktur dan pengguna dapat memahami kondisi jaringan tanpa harus membaca seluruh data secara manual. Aku juga melanjutkan pengerjaan poster seminar yang mulai kubuat pada 16 Oktober."
+  },
+  {
+    "id": 40,
+    "date": "2026-10-20",
+    "title_id": "Perancangan Struktur dan Arsitektur Dashboard",
+    "body_id": "Menentukan tahapan pembacaan data, pengolahan parameter, proses klasifikasi kualitas link, dan penyajian informasi pada antarmuka dashboard. Hari ini aku juga melanjutkan pembuatan poster seminar QoS Monitoring yang kukerjakan sejak 16 Oktober. Seperti setiap hari Selasa, aku menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 41,
+    "date": "2026-10-21",
+    "title_id": "Perancangan Struktur dan Arsitektur Dashboard",
+    "body_id": "Menyusun pembagian komponen utama dashboard menjadi beberapa bagian, yaitu Real-Time QoS Status, Link Stability Analysis, dan QoS History. Menentukan informasi yang akan ditempatkan pada masing-masing bagian berdasarkan fungsi monitoring yang dibutuhkan."
+  },
+  {
+    "id": 42,
+    "date": "2026-10-22",
+    "title_id": "Perancangan Struktur dan Arsitektur Dashboard",
+    "body_id": "Menganalisis hubungan antara nilai parameter QoS dengan status kualitas komunikasi pada masing-masing Link ID. Menentukan bagaimana hasil klasifikasi dapat dihubungkan dengan tabel monitoring dan indikator visual sehingga perubahan kondisi link dapat diketahui dengan lebih mudah."
+  },
+  {
+    "id": 43,
+    "date": "2026-10-23",
+    "title_id": "Perancangan Struktur dan Arsitektur Dashboard",
+    "body_id": "Mengikuti kegiatan open house Living Lab bersama Yuan dan Ryandika. Membuat rancangan awal layout dashboard berdasarkan struktur informasi yang telah ditentukan. Menyesuaikan posisi tabel, kartu informasi, indikator status, dan area grafik agar penggunaan ruang pada halaman dashboard dapat dilakukan secara efektif."
+  },
+  {
+    "id": 44,
+    "date": "2026-10-26",
+    "title_id": "Perancangan Antarmuka Pengguna",
+    "body_id": "Merancang bagian header dan identitas dashboard yang digunakan untuk memberikan informasi mengenai sistem monitoring. Menyesuaikan tampilan judul, identitas Living Lab, serta informasi pembaruan data agar dashboard memiliki struktur visual yang jelas."
+  },
+  {
+    "id": 45,
+    "date": "2026-10-27",
+    "title_id": "Perancangan Antarmuka Pengguna",
+    "body_id": "Menjalankan piket rutin hari Selasa di Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP. Setelah itu, aku merancang tampilan Real-Time QoS Status dalam bentuk tabel dengan kolom timestamp, Link ID, latency, jitter, packet loss, RSSI, dan status kualitas komunikasi agar kondisi jaringan mudah dipantau."
+  },
+  {
+    "id": 46,
+    "date": "2026-10-28",
+    "title_id": "Perancangan Antarmuka Pengguna",
+    "body_id": "Merancang tampilan indikator status kualitas komunikasi berdasarkan kategori Good, Fair, dan Poor. Menentukan penggunaan indikator visual yang berbeda untuk setiap kategori agar pengguna dapat mengenali kondisi link dengan cepat melalui tampilan dashboard. Pemetaan warnanya adalah hijau untuk Good, kuning untuk Fair, dan merah untuk Poor pada setiap link jaringan multi-hop."
+  },
+  {
+    "id": 47,
+    "date": "2026-10-29",
+    "title_id": "Perancangan Antarmuka Pengguna",
+    "body_id": "Merancang bagian Link Stability Analysis yang digunakan untuk menampilkan informasi mengenai kondisi kestabilan communication link berdasarkan data historis. Menentukan bentuk penyajian informasi seperti Most Stable Link dan Most Problematic Link agar dapat ditampilkan secara ringkas."
+  },
+  {
+    "id": 48,
+    "date": "2026-10-30",
+    "title_id": "Perancangan Antarmuka Pengguna",
+    "body_id": "open house living, Merancang bagian QoS History yang digunakan untuk menampilkan perubahan nilai parameter QoS dari waktu ke waktu. Menentukan bentuk grafik, sumbu waktu, parameter yang dapat dipilih, serta cara membedakan data dari masing-masing Link ID pada grafik."
+  },
+  {
+    "id": 49,
+    "date": "2026-11-02",
+    "title_id": "Implementasi Data dan Real-Time QoS Status",
+    "body_id": "Mempersiapkan struktur project dashboard pada laptop atau komputer yang digunakan untuk proses pengembangan. Menyiapkan file aplikasi, struktur folder, serta komponen dasar yang diperlukan untuk menjalankan aplikasi monitoring berbasis Python."
+  },
+  {
+    "id": 50,
+    "date": "2026-11-03",
+    "title_id": "Implementasi Data dan Real-Time QoS Status",
+    "body_id": "Mengimplementasikan proses pembacaan data QoS yang tersimpan di Raspberry Pi ke dalam aplikasi dashboard. Menyesuaikan proses pemuatan data dengan struktur data yang telah dipersiapkan sebelumnya sehingga data dapat digunakan oleh komponen monitoring pada aplikasi. Dashboard membaca data dari Raspberry Pi, sementara aplikasinya berjalan di perangkat terpisah. Seperti setiap hari Selasa, aku juga menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 51,
+    "date": "2026-11-04",
+    "title_id": "Implementasi Data dan Real-Time QoS Status",
+    "body_id": "Mengembangkan proses pengolahan data sebelum ditampilkan pada dashboard. Melakukan penyesuaian format data, pemilihan kolom yang diperlukan, serta pengelompokan data berdasarkan Link ID untuk mendukung proses visualisasi. Aku juga memperbaiki poster seminar yang telah kubuat pada Oktober agar siap dipublikasikan."
+  },
+  {
+    "id": 52,
+    "date": "2026-11-05",
+    "title_id": "Implementasi Data dan Real-Time QoS Status",
+    "body_id": "Mengimplementasikan bagian Real-Time QoS Status pada dashboard. Menyusun tabel monitoring yang menampilkan informasi timestamp, Link ID, latency, jitter, packet loss, RSSI, dan status kualitas komunikasi berdasarkan data yang diproses aplikasi. Status tiap link pada jaringan multi-hop ditampilkan dengan indikator hijau (Good), kuning (Fair), atau merah (Poor). Pada hari yang sama, aku mempublikasikan poster seminar QoS Monitoring setelah memperbaikinya sehari sebelumnya."
+  },
+  {
+    "id": 53,
+    "date": "2026-11-06",
+    "title_id": "Implementasi Data dan Real-Time QoS Status",
+    "body_id": "Melakukan pengecekan terhadap tampilan Real-Time QoS Status dan menyesuaikan format tabel agar informasi dapat dibaca dengan lebih jelas. Melakukan pemeriksaan terhadap urutan data, tampilan nilai parameter, serta pembaruan informasi monitoring pada dashboard. Pada hari yang sama, aku juga mendampingi Arifa saat kegiatan open house Living Lab di area kolam."
+  },
+  {
+    "id": 54,
+    "date": "2026-11-09",
+    "title_id": "Implementasi Threshold-Based Classification",
+    "body_id": "Mempelajari kembali aturan threshold yang digunakan untuk menentukan kategori kualitas masing-masing parameter QoS. Menyesuaikan aturan klasifikasi dengan parameter latency, jitter, packet loss, dan RSSI yang digunakan pada sistem monitoring."
+  },
+  {
+    "id": 55,
+    "date": "2026-11-10",
+    "title_id": "Implementasi Threshold-Based Classification",
+    "body_id": "Mengimplementasikan proses klasifikasi latency berdasarkan batas nilai yang telah ditentukan agar hasilnya dapat dikelompokkan menjadi Good, Fair, atau Poor. Hari ini Wi-Fi di Living Lab juga sempat mati. Saat kutelusuri, ternyata kabel pada PoE injector digigit semut. Aku membenahi kabel dan sambungannya sampai jaringan bisa digunakan kembali. Dari kejadian ini aku belajar bahwa gangguan jaringan tidak selalu berasal dari kode atau sinyal; kondisi perangkat fisik juga perlu dicek. Seperti setiap hari Selasa, aku juga menjalankan piket dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 56,
+    "date": "2026-11-11",
+    "title_id": "Implementasi Threshold-Based Classification",
+    "body_id": "Mengimplementasikan proses klasifikasi untuk parameter jitter dan packet loss. Menyesuaikan kondisi logika berdasarkan rentang nilai masing-masing parameter serta melakukan pengecekan terhadap beberapa nilai untuk memastikan aturan klasifikasi dapat diterapkan dengan benar."
+  },
+  {
+    "id": 57,
+    "date": "2026-11-12",
+    "title_id": "Implementasi Threshold-Based Classification",
+    "body_id": "Mengimplementasikan proses klasifikasi parameter RSSI pada aplikasi dashboard. Menyesuaikan aturan berdasarkan nilai kekuatan sinyal yang digunakan dalam sistem serta menghubungkannya dengan kategori kualitas komunikasi."
+  },
+  {
+    "id": 58,
+    "date": "2026-11-13",
+    "title_id": "Implementasi Threshold-Based Classification",
+    "body_id": "Mengintegrasikan hasil klasifikasi seluruh parameter QoS menggunakan Worst Parameter Rule. Menyesuaikan logika untuk menentukan status akhir setiap communication link berdasarkan kategori terendah dari parameter yang telah diklasifikasikan. Status akhir setiap link tersebut ditampilkan sebagai hijau (Good), kuning (Fair), atau merah (Poor). Pada hari yang sama, aku menemani Semestawan saat ia mengadakan open house Living Lab dan membantu mendampingi jalannya kegiatan."
+  },
+  {
+    "id": 59,
+    "date": "2026-11-15",
+    "title_id": "Persiapan Open House QoS Monitoring",
+    "body_id": "Mulai mempersiapkan open house yang akan kuadakan sendiri pada 20 November. Aku menyusun konsep kegiatan, menentukan materi utama tentang jaringan multi-hop dan QoS Monitoring, serta mencatat hal-hal yang perlu disiapkan agar penjelasannya mudah dipahami oleh peserta."
+  },
+  {
+    "id": 60,
+    "date": "2026-11-16",
+    "title_id": "Implementasi QoS History",
+    "body_id": "Menganalisis data historis QoS yang akan digunakan pada bagian QoS History dan menentukan pengelompokan data berdasarkan waktu serta Link ID. Di sela pekerjaan dashboard, aku melanjutkan persiapan open house dengan menyusun urutan materi dan memilih bagian proyek yang akan didemonstrasikan."
+  },
+  {
+    "id": 61,
+    "date": "2026-11-17",
+    "title_id": "Implementasi QoS History",
+    "body_id": "Mengimplementasikan grafik historis untuk menampilkan perubahan nilai parameter QoS dan menyesuaikan sumbu waktu serta nilai agar polanya mudah diamati. Persiapan open house juga kulanjutkan dengan merapikan bahan presentasi dan mencoba alur penjelasan. Karena hari Selasa, aku menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 62,
+    "date": "2026-11-18",
+    "title_id": "Implementasi QoS History",
+    "body_id": "Mengembangkan fitur pemilihan parameter QoS pada bagian QoS History agar pengguna dapat memilih latency, jitter, packet loss, atau RSSI. Untuk open house, aku menyiapkan contoh tampilan dashboard dan memastikan materi tentang status Good, Fair, dan Poor dapat dijelaskan secara singkat dan jelas."
+  },
+  {
+    "id": 63,
+    "date": "2026-11-19",
+    "title_id": "Implementasi QoS History",
+    "body_id": "Menyesuaikan tampilan grafik agar data dari setiap Link ID dapat dibedakan melalui legenda, label, rentang nilai, dan format waktu. Hari ini menjadi tahap akhir persiapan open house: aku mengecek kembali materi, perangkat, susunan demonstrasi, serta alur kegiatan untuk esok hari."
+  },
+  {
+    "id": 64,
+    "date": "2026-11-20",
+    "title_id": "Implementasi QoS History",
+    "body_id": "Mengadakan open house yang telah kupersiapkan sejak 15 November. Dalam kegiatan ini, aku menyampaikan materi seminar teknologi tentang Pengembangan Sistem QoS Monitoring pada Jaringan Multi-Hop di Living Lab, memperkenalkan proyek magang, dan mendemonstrasikan dashboard kepada peserta. Aku menjelaskan bagaimana status kualitas setiap link ditampilkan sebagai hijau (Good), kuning (Fair), atau merah (Poor), lalu menjawab pertanyaan peserta. Sebelum kegiatan, aku juga menguji QoS History dengan data dari beberapa communication link agar demonstrasinya berjalan lancar."
+  },
+  {
+    "id": 65,
+    "date": "2026-11-23",
+    "title_id": "Implementasi Link Stability Analysis",
+    "body_id": "Menganalisis metode yang digunakan untuk mengevaluasi kestabilan communication link berdasarkan data historis QoS. Mempelajari penggunaan hasil klasifikasi Good, Fair, dan Poor serta statistik deskriptif dalam proses analisis kestabilan link."
+  },
+  {
+    "id": 66,
+    "date": "2026-11-24",
+    "title_id": "Implementasi Link Stability Analysis",
+    "body_id": "Mengimplementasikan proses perhitungan nilai rata-rata, minimum, dan maksimum dari parameter QoS pada data historis. Menyesuaikan proses perhitungan berdasarkan masing-masing Link ID sehingga performa setiap link dapat dianalisis secara terpisah. Seperti setiap hari Selasa, aku juga menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 67,
+    "date": "2026-11-25",
+    "title_id": "Implementasi Link Stability Analysis",
+    "body_id": "Mengimplementasikan perhitungan standard deviation untuk mengetahui tingkat variasi data QoS pada setiap communication link. Melakukan pengecekan terhadap hasil perhitungan dan hubungan nilai variasi dengan kestabilan komunikasi."
+  },
+  {
+    "id": 68,
+    "date": "2026-11-26",
+    "title_id": "Implementasi Link Stability Analysis",
+    "body_id": "Mengembangkan proses identifikasi Most Stable Link dan Most Problematic Link berdasarkan data historis dan hasil klasifikasi. Menyesuaikan logika pemilihan link dengan parameter dan kriteria analisis yang telah ditentukan."
+  },
+  {
+    "id": 69,
+    "date": "2026-11-27",
+    "title_id": "Implementasi Link Stability Analysis",
+    "body_id": "Mengintegrasikan hasil Link Stability Analysis ke dalam tampilan dashboard. Menyesuaikan bentuk kartu informasi, indikator, serta informasi pendukung agar hasil analisis dapat ditampilkan bersama dengan komponen monitoring lainnya."
+  },
+  {
+    "id": 70,
+    "date": "2026-11-30",
+    "title_id": "Pengujian dan Penyempurnaan Dashboard",
+    "body_id": "Melakukan pengujian terhadap seluruh bagian dashboard yang telah dikembangkan. Memeriksa tampilan Real-Time QoS Status, Link Stability Analysis, dan QoS History secara keseluruhan untuk mengetahui bagian yang masih membutuhkan penyesuaian."
+  },
+  {
+    "id": 71,
+    "date": "2026-12-01",
+    "title_id": "Pengujian dan Penyempurnaan Dashboard",
+    "body_id": "Melakukan validasi terhadap data yang ditampilkan pada dashboard dengan membandingkan nilai pada dashboard dengan data sumber. Memeriksa parameter latency, jitter, packet loss, RSSI, timestamp, dan Link ID untuk memastikan informasi yang ditampilkan sesuai. Seperti setiap hari Selasa, aku juga menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 72,
+    "date": "2026-12-02",
+    "title_id": "Pengujian dan Penyempurnaan Dashboard",
+    "body_id": "Melakukan pengujian terhadap proses threshold-based classification menggunakan beberapa kondisi nilai QoS. Aku mengecek hasil klasifikasi masing-masing parameter dan memastikan Worst Parameter Rule menghasilkan status link sesuai aturan. Berdasarkan hasil pengujian tersebut, aku sekaligus menyempurnakan tampilan dashboard dengan menyesuaikan ukuran tabel, posisi komponen, indikator status, grafik, dan elemen antarmuka lainnya agar lebih rapi dan mudah digunakan."
+  },
+  {
+    "id": 73,
+    "date": "2026-12-03",
+    "title_id": "Pengujian dan Penyempurnaan Dashboard",
+    "body_id": "Melakukan pengujian ulang terhadap dashboard setelah dilakukan berbagai penyesuaian. Memeriksa kembali fungsi monitoring, klasifikasi, grafik historis, dan analisis kestabilan untuk memastikan seluruh komponen dapat digunakan secara terpadu."
+  },
+  {
+    "id": 74,
+    "date": "2026-12-06",
+    "title_id": "Finalisasi dan Dokumentasi Dashboard",
+    "body_id": "Melakukan pemeriksaan akhir terhadap seluruh fitur yang terdapat pada dashboard. Meninjau kembali fungsi pembacaan data, klasifikasi kualitas link, monitoring real-time, grafik historis, dan analisis kestabilan communication link."
+  },
+  {
+    "id": 75,
+    "date": "2026-12-07",
+    "title_id": "Finalisasi dan Dokumentasi Dashboard",
+    "body_id": "Melakukan perapian struktur kode dan komponen aplikasi dashboard. Meninjau kembali penamaan variabel, struktur fungsi, pengelompokan kode, serta bagian-bagian aplikasi yang perlu dirapikan agar project lebih mudah dipahami dan dikembangkan kembali."
+  },
+  {
+    "id": 76,
+    "date": "2026-12-08",
+    "title_id": "Finalisasi dan Dokumentasi Dashboard",
+    "body_id": "Menyusun dokumentasi penggunaan dashboard dengan menjelaskan fungsi dari setiap bagian antarmuka. Mendokumentasikan informasi yang ditampilkan pada tabel monitoring, indikator kualitas, grafik QoS History, serta bagian Link Stability Analysis. Seperti setiap hari Selasa, aku juga menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 77,
+    "date": "2026-12-09",
+    "title_id": "Finalisasi dan Dokumentasi Dashboard",
+    "body_id": "Melakukan simulasi penggunaan dashboard sebagai media monitoring kondisi jaringan. Memeriksa alur penggunaan mulai dari pembacaan data hingga penyajian informasi dan melakukan pengecekan akhir terhadap pengalaman penggunaan dashboard."
+  },
+  {
+    "id": 78,
+    "date": "2026-12-10",
+    "title_id": "Finalisasi dan Dokumentasi Dashboard",
+    "body_id": "Melakukan finalisasi keseluruhan dashboard dan meninjau kembali kesesuaian antara fungsi aplikasi dengan kebutuhan monitoring yang telah ditentukan. Menyiapkan dokumentasi dan materi pendukung yang diperlukan untuk proses pelaporan serta penyampaian hasil pengembangan dashboard selama kegiatan magang. Hasil akhirnya menampilkan status kualitas setiap link jaringan multi-hop sebagai hijau (Good), kuning (Fair), atau merah (Poor)."
+  },
+  {
+    "id": 79,
+    "date": "2026-12-15",
+    "title_id": "Piket Rutin Living Lab",
+    "body_id": "Menjalankan piket rutin hari Selasa di Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 80,
+    "date": "2026-12-22",
+    "title_id": "Piket Rutin Living Lab",
+    "body_id": "Menjalankan piket rutin hari Selasa di Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 81,
+    "date": "2026-12-29",
+    "title_id": "Piket Rutin Living Lab",
+    "body_id": "Menjalankan piket rutin hari Selasa di Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, lalu mengisi checklist SOP."
+  }
+]

@@ -1,0 +1,81 @@
+First internship meeting with the Dago Engineering mentor.
+Cleaned the Living Lab area and studied the ESP32 nodes in its multi-hop network.
+Started writing code for the six ESP32 nodes in the Living Lab multi-hop network.
+Joined the weekly meeting with the Dago Engineering mentor and Living Lab supervisor.
+Performed the regular Tuesday Living Lab duty: created content, checked temperature, TDS, and pH in the hydroponic system and fish pond, checked electrical voltage, and completed the SOP checklist.
+Discussed the ESP32 code with AI and learned how to program the six nodes in the Living Lab multi-hop network.
+Uploaded code to each node and checked that the flow followed the Living Lab multi-hop network design. ESP32 links L1–L5 use ESP-NOW; the Gateway forwards data to the Raspberry Pi through MQTT.
+Reviewed the code uploaded to the ESP32 nodes to find any flow errors against the multi-hop network architecture.
+Studied and assessed equipment for multi-hop network testing in the Living Lab and on the Undiksha grounds.
+Tested the ESP32 multi-hop code. The flow worked, but some parameter calculations still needed correction, so I continued assessing the test equipment. As on every Tuesday, I also performed Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
+Met with the Living Lab supervisor to discuss progress and lab conditions, including the restriction on using the Raspberry Pi for a monitoring dashboard.
+Worked on correcting the QoS parameter calculations for the Living Lab multi-hop network, including discussions with AI.
+Met with the Dago Engineering mentor to discuss progress and the company's industry plans.
+Met with the Dago Engineering mentor and Living Lab supervisor to report progress and challenges in the lab.
+Performed the regular Tuesday Living Lab duty by creating content, checking temperature, TDS, and pH in the pond and hydroponic garden, and completing the SOP checklist. Afterward, I continued correcting the QoS calculations for the Living Lab multi-hop network.
+Met with the Living Lab supervisor to report progress and challenges and discuss the internship work to be carried out at the Undiksha Living Lab.
+Successfully corrected the QoS parameter calculations, including latency.
+Collected QoS data from the Living Lab multi-hop network. The ESP32 nodes communicate through ESP-NOW, and the Gateway sends data to the Raspberry Pi through MQTT. The data is stored on the FTK Undiksha Living Lab's Raspberry Pi and serves as the source for the monitoring dashboard.
+Met with the Living Lab supervisor to report progress and challenges; drained the fish pond to measure the fish.
+Evaluated QoS data collection on the Raspberry Pi, then continued draining and cleaning the fish pond. As on every Tuesday, I also performed Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
+Surveyed lettuce plants in Kintamani to understand problems affecting the plants at the Living Lab.
+Attended internship monitoring and evaluation with supervisor and examiner Mr. Hendra and Dago Engineering mentor Ms. Sri.
+Focused on preparing the internship proposal.
+Attended the weekly Living Lab meeting with Mr. Saindra and presented progress and findings from the Kintamani lettuce survey.
+Performed the regular Tuesday Living Lab duty by creating social media content, checking temperature, TDS, pH, and voltage, and completing the SOP checklist. Afterward, I finished the internship proposal and submitted the approval sheet for an electronic signature.
+Submitted the signed internship proposal and met with the Dago Engineering mentor for guidance on the planned dashboard.
+Visited the Dago Engineering office, tried remote access to the Living Lab Raspberry Pi using Tailscale, and collected fish fry in Gerokgak for the Smart Fish cultivation project.
+Met with Dago Engineering mentors to report Living Lab progress and challenges.
+Joined the weekly Living Lab meeting with Mr. Windu and Mr. Yudha. Reviewed the network monitoring system and the dashboard's purpose: making ESP32 multi-hop communication conditions easier to observe.
+Analyzed the dashboard's information needs and studied how latency, jitter, packet loss, and RSSI describe network communication quality. As on every Tuesday, I also performed Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
+Met with the Living Lab supervisor. Studied ESP32 multi-hop communication links and their Link IDs, considering how to show each link separately on the dashboard.
+Analyzed users' need for concise monitoring information, including timestamps, Link IDs, QoS values, and communication quality status. The dashboard goal was to show the quality of each multi-hop network link as green (Good), yellow (Fair), or red (Poor).
+Took photos for a Living Lab seminar and outlined the dashboard's functions, information structure, and relationship to the source QoS data.
+Demonstrated the progress report and studied the QoS data structure: timestamps, Link IDs, source and destination nodes, latency, jitter, packet loss, RSSI, throughput, and LQI.
+Identified data columns for monitoring and link quality classification, and related them to the monitoring table, history charts, and communication quality analysis. As on every Tuesday, I also performed Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
+Prepared the data structure for the dashboard application, checking numeric QoS values and adjusting their format for processing and visualization.
+Checked timestamp and Link ID consistency so records could be separated and analyzed by communication link.
+Reviewed the full source data structure and confirmed that the QoS parameters needed for monitoring were available and processable. Alongside that work, I began making a poster for the Living Lab QoS Monitoring seminar.
+Designed the main dashboard layout so monitoring information would be organized and network conditions could be understood without reading every raw record. I also continued working on the seminar poster I had started on 16 October.
+Defined the steps for reading data, processing parameters, classifying link quality, and presenting the results in the dashboard interface. I also continued making the QoS Monitoring seminar poster, which I had been working on since 16 October. As on every Tuesday, I performed Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
+Planned the dashboard's three main sections—Real-Time QoS Status, Link Stability Analysis, and QoS History—and assigned monitoring information to each.
+Analyzed how QoS values determine communication quality for each Link ID and how classifications could appear in the monitoring table and visual indicators.
+Attended the Living Lab open house with Yuan and Ryandika. Drafted a dashboard layout with tables, information cards, status indicators, and charts.
+Designed the dashboard header and identity, including the title, Living Lab branding, and data update information.
+Performed the regular Tuesday Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist. Afterward, I designed the Real-Time QoS Status table with timestamp, Link ID, latency, jitter, packet loss, RSSI, and quality status columns so the network condition would be easy to monitor.
+Designed distinct visual indicators for Good, Fair, and Poor communication quality so users could recognize link conditions quickly. The color mapping for each multi-hop link was green for Good, yellow for Fair, and red for Poor.
+Designed the Link Stability Analysis section to summarize historical link stability, including the Most Stable Link and Most Problematic Link.
+Attended the Living Lab open house and designed QoS History charts, including time axes, selectable parameters, and visual distinctions between Link IDs.
+Prepared the Python dashboard project structure on the development computer, including application files, folders, and core monitoring components.
+Implemented QoS data loading from the Raspberry Pi into the dashboard and aligned it with the prepared data structure for monitoring components. The dashboard reads data from the Raspberry Pi while the app runs on a separate device. As on every Tuesday, I also performed Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
+Developed data processing before display, including format adjustments, column selection, and grouping by Link ID for visualization. I also revised the seminar poster I had made in October so it was ready to publish.
+Implemented the Real-Time QoS Status table with timestamps, Link IDs, latency, jitter, packet loss, RSSI, and classified communication quality. Each link in the multi-hop network was shown with a green (Good), yellow (Fair), or red (Poor) indicator. On the same day, I published the QoS Monitoring seminar poster after revising it the day before.
+Reviewed the Real-Time QoS Status display and improved table readability, data order, parameter formatting, and update behavior. On the same day, I also accompanied Arifa during a Living Lab open house by the pond.
+Reviewed threshold rules for QoS quality categories and aligned them with latency, jitter, packet loss, and RSSI.
+Implemented latency classification using the defined thresholds to assign Good, Fair, or Poor categories. The Living Lab Wi-Fi also went down today. When I checked the connection, I found that ants had chewed the cable connected to the PoE injector. I repaired the cable and its connection so the network could be used again. It reminded me that network trouble does not always come from code or signal quality; the physical hardware matters too. As on every Tuesday, I also performed duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
+Implemented jitter and packet loss classification and checked sample values against the defined ranges.
+Implemented RSSI classification based on signal strength rules and connected it to communication quality categories.
+Combined all QoS classifications using the Worst Parameter Rule to determine each communication link's final status from its lowest-rated parameter. Each link's final status was displayed as green (Good), yellow (Fair), or red (Poor). On the same day, I accompanied Semestawan while he hosted a Living Lab open house and helped support the activity.
+Started preparing the open house I would host on 20 November. I drafted the event concept, selected the main material about the multi-hop network and QoS Monitoring, and listed what needed to be prepared so the explanation would be easy for participants to follow.
+Analyzed historical QoS data for QoS History and planned its grouping by time and Link ID. Alongside the dashboard work, I continued preparing the open house by arranging the presentation sequence and choosing the project sections to demonstrate.
+Implemented historical charts for QoS parameters and adjusted the time and value axes so patterns were easier to observe. I also refined the open house presentation and rehearsed the explanation flow. Because it was Tuesday, I performed Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
+Added a QoS History control for choosing latency, jitter, packet loss, or RSSI. For the open house, I prepared dashboard examples and made sure the Good, Fair, and Poor status categories could be explained clearly and concisely.
+Improved the charts so each Link ID could be distinguished through legends, labels, value ranges, and time formatting. This was the final day of open house preparation, so I rechecked the materials, equipment, demonstration sequence, and event flow for the next day.
+Hosted the open house I had been preparing since 15 November. During the event, I delivered a technology seminar on the QoS Monitoring System for the Living Lab Multi-Hop Network, introduced my internship project, and demonstrated the dashboard. I explained how each link's quality appears as green (Good), yellow (Fair), or red (Poor), then answered participants' questions. Before the event, I also tested QoS History with data from several communication links so the demonstration would run smoothly.
+Studied methods for evaluating link stability from historical QoS data, Good/Fair/Poor classifications, and descriptive statistics.
+Implemented average, minimum, and maximum QoS calculations for each Link ID to analyze link performance separately. As on every Tuesday, I also performed Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
+Implemented standard deviation calculations for each link and checked how variation related to communication stability.
+Developed methods for identifying the Most Stable Link and Most Problematic Link from historical data and classifications.
+Integrated Link Stability Analysis into the dashboard with information cards, indicators, and supporting details.
+Tested all dashboard sections—Real-Time QoS Status, Link Stability Analysis, and QoS History—to identify needed refinements.
+Validated displayed data against the source, checking latency, jitter, packet loss, RSSI, timestamps, and Link IDs. As on every Tuesday, I also performed Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
+Tested threshold-based classification with several QoS conditions, checked each parameter's category, and verified that the Worst Parameter Rule produced the expected link status. Based on those results, I also refined the dashboard layout by adjusting table sizes, component positions, status indicators, charts, and other interface elements so it would be cleaner and easier to use.
+Retested monitoring, classification, historical charts, and stability analysis after the interface changes.
+Reviewed all dashboard features, including data loading, link classification, real-time monitoring, historical charts, and link stability analysis.
+Cleaned up the application code structure, including variable names, functions, and component organization, to make the project easier to understand and extend.
+Wrote user documentation for the monitoring table, quality indicators, QoS History charts, and Link Stability Analysis section. As on every Tuesday, I also performed Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
+Simulated dashboard use from data loading through presentation and performed a final usability check.
+Finalized the dashboard, checked its fit with the monitoring requirements, and prepared supporting documentation and presentation materials for the internship report. The finished dashboard shows the quality of each multi-hop network link as green (Good), yellow (Fair), or red (Poor).
+Performed the regular Tuesday Living Lab duty by creating content, checking temperature, TDS, and pH in the hydroponic system and fish pond, and completing the SOP checklist.
+Performed the regular Tuesday Living Lab duty by creating content, checking temperature, TDS, and pH in the hydroponic system and fish pond, and completing the SOP checklist.
+Performed the regular Tuesday Living Lab duty by creating content, checking temperature, TDS, and pH in the hydroponic system and fish pond, and completing the SOP checklist.

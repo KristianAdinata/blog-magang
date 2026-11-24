@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f2eb">
+  <meta name="description" content="Blog magang I Made Kristian Adinata tentang QoS Monitoring, yang menampilkan kualitas tiap link jaringan multi-hop dengan status hijau, kuning, atau merah.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=DM+Mono:wght@400;500&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap"><link rel="icon" href="/assets/favicon.png" type="image/png"><link rel="stylesheet" href="/styles.css?v=20261124-2"><link rel="stylesheet" href="/slider.css?v=20261124-2"><link rel="stylesheet" href="/project.css?v=20261124-2"><link rel="stylesheet" href="/topology.css?v=20261124-2">
+  <title>Blog Magang — I Made Kristian Adinata</title><script type="module" src="/app.js?v=20261124-2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Lewati ke konten</a><div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header" id="top"><div class="shell header-inner">
+    <a class="brand" href="/" aria-label="Kristian Blog"><span class="brand-mark">K<span>✳</span></span><span class="brand-name"><strong>kristian<span class="brand-period">.</span></strong><small data-i18n="brandSub">BLOG MAGANG / 2026</small></span></a>
+    <nav class="main-nav" id="site-navigation" aria-label="Navigasi utama"><a href="#project" data-i18n="navProject">Proyek</a><a href="#latest" data-i18n="navLatest">Artikel</a><a href="#gallery" data-i18n="navGallery">Galeri</a><a href="#archive" data-i18n="navArchive">Arsip harian</a><a href="#about" data-i18n="navAbout">Tentang</a></nav>
+    <div class="language-switch" role="group" aria-label="Language"><button type="button" data-lang="id" aria-pressed="true">ID</button><span>/</span><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+    <button class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="Buka menu navigasi"><span></span><span></span><span class="sr-only">Menu</span></button>
+  </div></header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">BLOG MAGANG · LIVING LAB FTK × DAGO ENGINEERING</span></div>
+        <h1 id="hero-title"><span data-i18n="heroTitleA">Cerita dari</span><br><em data-i18n="heroTitleB">Living Lab.</em></h1>
+        <p class="hero-lead" data-i18n="heroLead">Cerita belajar di Living Lab dan membangun QoS Monitoring: dashboard yang menampilkan kualitas tiap link jaringan multi-hop sebagai hijau (Good), kuning (Fair), atau merah (Poor).</p>
+        <div class="hero-actions"><a class="button button-dark" href="#latest"><span data-i18n="heroExplore">Baca tulisan terbaru</span><span aria-hidden="true">↗</span></a><a class="text-link" href="#about"><span data-i18n="heroMeet">Kenalan dulu</span><span aria-hidden="true">↓</span></a></div>
+        <div class="hero-signature"><span class="signature-line"></span><span>I Made Kristian Adinata<br><small data-i18n="heroByline">Mahasiswa Ilmu Komputer · Undiksha</small></span></div>
+      </div>
+      <div class="hero-stage" role="region" aria-label="Cerita unggulan 3D"><div class="stage-orbit orbit-one" aria-hidden="true"></div><div class="stage-orbit orbit-two" aria-hidden="true"></div><span class="stage-edition" data-i18n="stageEdition">CERITA MAGANG / 3D</span><span class="stage-note" data-i18n="stageNote">TARIK KARTU UNTUK MENJELAJAHI ↔</span><div class="story-stack" id="story-stack"></div><div class="hero-slide-info" aria-live="polite"><small id="hero-active-category"></small><strong id="hero-active-title"></strong></div><div class="hero-pagination" id="hero-pagination" role="group" aria-label="Pilih cerita"></div><span class="stage-caption" data-i18n="stageCaption">Pilih kartu, lalu klik untuk membaca</span><div class="hero-slide-controls"><button id="hero-prev" type="button" aria-label="Cerita sebelumnya">←</button><span id="hero-count" aria-live="polite">01 / 06</span><button id="hero-next" type="button" aria-label="Cerita berikutnya">→</button></div></div>
+    </section>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>LIVING LAB FTK UNDIKSHA</span><i>✳</i><span>ESP32 & MULTI-HOP</span><i>✳</i><span>QUALITY OF SERVICE</span><i>✳</i><span>DAGO ENGINEERING</span><i>✳</i><span>LIVING LAB FTK UNDIKSHA</span><i>✳</i><span>ESP32 & MULTI-HOP</span><i>✳</i><span>QUALITY OF SERVICE</span><i>✳</i><span>DAGO ENGINEERING</span><i>✳</i></div></div>
+    <section class="project-summary section-pad" id="project" aria-labelledby="project-title">
+      <div class="shell project-summary-grid">
+        <div class="project-summary-main">
+          <span class="section-kicker" data-i18n="projectKicker">RINGKASAN PROYEK</span>
+          <h2 id="project-title" data-i18n="projectTitle">Apa yang kubangun selama magang.</h2>
+          <p data-i18n="projectLead">Di Living Lab FTK Undiksha bersama PT. Dago Engineering, aku mengembangkan QoS Monitoring agar kondisi tiap link jaringan ESP32 multi-hop lebih mudah dibaca.</p>
+          <div class="project-stats">
+            <div><strong>6</strong><span data-i18n="projectStatNodes">perangkat ESP32</span></div>
+            <div><strong>5</strong><span data-i18n="projectStatLinks">link jaringan</span></div>
+            <div><strong>3</strong><span data-i18n="projectStatStates">kategori kualitas</span></div>
+          </div>
+          <div class="project-actions"><a href="#topology" data-i18n="projectExplore">Jelajahi topologi ↗</a><a id="project-read" href="/stories/dari-data-menjadi-dashboard.html" data-i18n="projectRead">Baca proses dashboard ↗</a></div>
+        </div>
+        <ol class="project-summary-steps">
+          <li><span>01</span><div><small data-i18n="projectNetworkKicker">JARINGAN</small><h3 data-i18n="projectNetworkTitle">Enam ESP32 dalam satu alur.</h3><p data-i18n="projectNetworkBody">Gateway, dua repeater, dan tiga sensor node berkomunikasi melalui ESP-NOW pada L1–L5. Gateway mengirim data ke Raspberry Pi melalui MQTT; dashboard membaca data dari Raspberry Pi.</p></div></li>
+          <li><span>02</span><div><small data-i18n="projectProcessKicker">PROSES</small><h3 data-i18n="projectProcessTitle">Dari pengujian ke data QoS.</h3><p data-i18n="projectProcessBody">Aku menelusuri alur jaringan serta parameter latency, jitter, packet loss, dan RSSI sebelum menyiapkan data untuk dashboard.</p></div></li>
+          <li><span>03</span><div><small data-i18n="projectResultKicker">HASIL</small><h3 data-i18n="projectResultTitle">Kualitas link lebih mudah dibaca.</h3><p data-i18n="projectResultBody">QoS Monitoring menampilkan status Good, Fair, atau Poor per link, disertai riwayat QoS dan analisis kestabilan link.</p></div></li>
+        </ol>
+      </div>
+      <div class="shell project-dashboard" id="project-dashboard">
+        <div class="project-dashboard-intro">
+          <span class="section-kicker" data-i18n="projectDemoKicker">LIHAT HASIL PROYEK</span>
+          <h3 data-i18n="projectDemoTitle">QoS Monitoring, dari dekat.</h3>
+          <p data-i18n="projectDemoLead">Jelajahi tiga tampilan hasil dashboard yang kubangun: gambaran jaringan, status tiap link, dan grafik riwayat pengukuran.</p>
+          <div class="project-dashboard-flow" aria-label="Alur data proyek"><span>ESP32 <small>ESP-NOW</small></span><b aria-hidden="true">→</b><span>Gateway <small>MQTT</small></span><b aria-hidden="true">→</b><span>Raspberry Pi</span><b aria-hidden="true">→</b><span>Dashboard</span></div>
+          <p class="project-dashboard-note" data-i18n="projectDemoNote">Cuplikan dari dokumentasi proyek, bukan pemantauan langsung. Pada tangkapan layar status, kelima link sedang Good.</p>
+        </div>
+        <div class="project-dashboard-browser">
+          <div class="project-dashboard-bar"><span class="project-dashboard-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>QoS Monitoring / Living Lab FTK Undiksha</span><span class="project-dashboard-bar-icon" aria-hidden="true">↗</span></div>
+          <div class="project-dashboard-tabs" role="tablist" aria-label="Tampilan dashboard">
+            <button id="project-tab-overview" type="button" role="tab" aria-controls="project-preview" aria-selected="true" tabindex="0" data-project-view="overview" data-i18n="projectDemoOverview">01 · Ringkasan</button>
+            <button id="project-tab-status" type="button" role="tab" aria-controls="project-preview" aria-selected="false" tabindex="-1" data-project-view="status" data-i18n="projectDemoStatus">02 · Status link</button>
+            <button id="project-tab-history" type="button" role="tab" aria-controls="project-preview" aria-selected="false" tabindex="-1" data-project-view="history" data-i18n="projectDemoHistory">03 · Riwayat QoS</button>
+          </div>
+          <div class="project-dashboard-preview" id="project-preview" role="tabpanel" aria-labelledby="project-tab-overview" data-view="overview">
+            <img id="project-preview-image" src="/assets/thumbs/dashboard-nov07.jpg" srcset="/assets/thumbs/dashboard-nov07-400.jpg 400w, /assets/thumbs/dashboard-nov07.jpg 800w" sizes="(max-width:850px) calc(100vw - 38px), 760px" alt="Tampilan dashboard QoS Monitoring dengan topologi, tabel status, dan analisis kestabilan" loading="lazy" decoding="async" width="800" height="519">
+          </div>
+          <div class="project-dashboard-foot">
+            <div class="project-dashboard-description"><small id="project-preview-date">7 NOVEMBER 2026</small><strong id="project-preview-title">Satu layar untuk melihat seluruh jaringan.</strong><p id="project-preview-caption" aria-live="polite">Topologi, tabel status, dan analisis kestabilan link ditampilkan berdampingan agar kondisi jaringan mudah dipantau.</p><a id="project-preview-full" href="/dashboard-image.html" target="_blank" rel="noopener" data-i18n="projectDemoFull">Buka tangkapan layar penuh ↗</a></div>
+            <div class="project-dashboard-controls" role="group" aria-label="Navigasi tampilan dashboard"><button id="project-preview-prev" type="button" aria-label="Tampilan sebelumnya">←</button><span id="project-preview-count">01 / 03</span><button id="project-preview-next" type="button" aria-label="Tampilan berikutnya">→</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="latest-section section-pad" id="latest" aria-labelledby="latest-title"><div class="shell"><div class="section-head"><div><span class="section-kicker" data-i18n="latestKicker">01 / CERITA MAGANG</span><h2 id="latest-title" data-i18n="latestTitle">Artikel terbaru.</h2></div><p data-i18n="latestIntro">Cerita yang lebih utuh tentang proses, kendala, dan hal yang kupelajari selama magang.</p></div><div class="latest-grid" id="latest-grid"></div></div></section>
+    <section class="gallery-section section-pad" id="gallery" aria-labelledby="gallery-title"><div class="shell"><div class="section-head"><div><span class="section-kicker" data-i18n="galleryKicker">02 / DOKUMENTASI</span><h2 id="gallery-title" data-i18n="galleryTitle">Di balik cerita.</h2></div><p data-i18n="galleryIntro">Foto kegiatan, perangkat, hasil pengujian, dan perkembangan dashboard dari sepanjang perjalanan magang.</p></div><button class="gallery-feature" id="gallery-feature" type="button"><span class="gallery-feature-image"><img src="/assets/thumbs/lab-opening.jpg" srcset="/assets/thumbs/lab-opening-400.jpg 400w, /assets/thumbs/lab-opening.jpg 800w" sizes="(max-width:760px) calc(100vw - 40px), 55vw" alt="" loading="lazy" decoding="async"></span><span class="gallery-feature-copy"><small data-i18n="galleryFeatureKicker">18 AGUSTUS 2026 / PEMBUKAAN LIVING LAB</small><strong data-i18n="galleryFeatureTitle">Momen awal yang mempertemukan kami.</strong><span data-i18n="galleryFeatureBody">Foto bersama pada pembukaan Living Lab 18 Agustus 2026, bersama mentor Dago, pembimbing living lab (dosen undiksha) dan direktur PT. Dago Engineering.</span><em aria-hidden="true">↗</em></span></button><div class="gallery-filters" id="gallery-filters" role="group" aria-label="Filter dokumentasi"></div><div class="gallery-count" id="gallery-count" aria-live="polite"></div><div class="gallery-grid" id="gallery-grid"></div><div class="gallery-more-wrap"><button class="button button-outline" id="gallery-more" type="button" hidden>Lihat dokumentasi berikutnya ↓</button></div></div></section>
+    <dialog class="media-dialog" id="media-dialog" aria-label="Dokumentasi"><div class="media-dialog-inner"><button class="media-dialog-close" id="media-close" type="button" aria-label="Tutup">×</button><div class="media-dialog-visual" id="media-visual"><button id="media-prev" type="button" aria-label="Sebelumnya">←</button><span class="media-dialog-frame" id="media-frame"><img id="media-large" alt="" draggable="false"></span><button id="media-next" type="button" aria-label="Berikutnya">→</button></div><div class="media-dialog-copy"><span id="media-position"></span><h3 id="media-title"></h3><p id="media-caption"></p><span class="media-swipe-hint" data-i18n="gallerySwipe">Geser untuk melihat foto lain ↔</span><a id="media-original" target="_blank" rel="noopener" href="#"></a></div></div></dialog>
+    <section class="topology-section section-pad" id="topology" aria-labelledby="topology-title">
+      <div class="shell">
+        <div class="section-head">
+          <div><span class="section-kicker" data-i18n="topologyKicker">JELAJAHI PROYEK</span><h2 id="topology-title" data-i18n="topologyTitle">Lima link, satu jaringan.</h2></div>
+          <p data-i18n="topologyIntro">Pilih L1–L5 pada gambar topologi asli untuk melihat node dan status kualitas yang terdokumentasi. Kelima link antar ESP32 menggunakan ESP-NOW.</p>
+        </div>
+        <div class="topology-layout">
+          <div class="topology-visual">
+            <div class="topology-toolbar">
+              <p id="topology-zoom-hint" data-i18n="topologyZoomHint">Cubit atau tekan +/− untuk memperbesar; geser gambar setelah diperbesar.</p>
+              <div class="topology-zoom-controls" role="group" aria-label="Kontrol zoom topologi">
+                <button id="topology-zoom-out" type="button" aria-label="Perkecil topologi" disabled>−</button>
+                <span id="topology-zoom-value" aria-live="polite">100%</span>
+                <button id="topology-zoom-in" type="button" aria-label="Perbesar topologi">+</button>
+                <button id="topology-zoom-reset" type="button" aria-label="Kembalikan ukuran topologi">↺</button>
+              </div>
+            </div>
+            <div class="topology-map" id="topology-map" role="region" aria-label="Peta jaringan yang dapat diperbesar dan digeser" aria-describedby="topology-zoom-hint" tabindex="0">
+              <div class="topology-canvas" id="topology-canvas">
+                <img id="topology-image" src="/assets/photos/topology-original.png" alt="Topologi asli jaringan ESP32 multi-hop" width="1446" height="972" loading="lazy" decoding="async" draggable="false">
+                <svg class="topology-paths" viewBox="0 0 1446 972" preserveAspectRatio="none" aria-hidden="true">
+                  <path data-link-path="L1" d="M953 585 L1137 753"/><path data-link-path="L2" d="M953 585 L1137 408"/><path data-link-path="L3" d="M514 342 L827 109"/><path data-link-path="L4" d="M513 373 L687 584"/><path data-link-path="L5" d="M183 343 L370 343"/><path data-link-path="MQTT" d="M62 474 L184 659"/>
+                </svg>
+                <div id="topology-hotspots" class="topology-hotspots"></div>
+                <div id="topology-node-hotspots" class="topology-node-hotspots"></div>
+              </div>
+            </div>
+            <a class="topology-original" href="/assets/photos/topology-original.png" target="_blank" rel="noopener" data-i18n="topologyFull">Buka gambar topologi ukuran penuh ↗</a>
+            <div class="topology-selector-group">
+              <span data-i18n="topologyLinksLabel">PILIH LINK</span>
+              <div id="topology-selectors" class="topology-selectors" role="group" aria-label="Pilih link jaringan"></div>
+            </div>
+            <div class="topology-selector-group">
+              <span data-i18n="topologyNodesLabel">JELAJAHI PERANGKAT</span>
+              <div id="topology-node-selectors" class="topology-node-selectors" role="group" aria-label="Pilih perangkat jaringan"></div>
+            </div>
+            <a class="topology-detail-jump" href="#topology-detail" data-i18n="topologyDetailsJump">Lihat detail pilihan ↓</a>
+            <p class="topology-mqtt" data-i18n="topologyMqtt">L1–L5 antar ESP32 memakai ESP-NOW. Hanya jalur Gateway–Raspberry Pi memakai MQTT; dashboard mengambil data dari Raspberry Pi.</p>
+            <p class="topology-flow-note" data-i18n="topologyFlowNote">Garis bergerak hanya ilustrasi koneksi. Status berasal dari tangkapan layar, bukan telemetri langsung.</p>
+          </div>
+          <div id="topology-detail" class="topology-detail" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+    <section class="archive-section section-pad" id="archive" aria-labelledby="archive-title"><div class="shell"><div class="section-head"><div><span class="section-kicker" data-i18n="archiveKicker">03 / CATATAN PENDUKUNG</span><h2 id="archive-title" data-i18n="archiveTitle">Arsip harian.</h2></div><p data-i18n="archiveIntro">Jejak kegiatan per hari yang menjadi dasar artikel-artikel di atas.</p></div>
+      <div class="archive-tools"><label class="search-field"><span aria-hidden="true">⌕</span><span class="sr-only" data-i18n="searchLabel">Cari artikel, foto, dan catatan</span><input id="search" type="search" placeholder="Cari artikel, foto, atau catatan..." autocomplete="off"></label><label class="select-field"><span class="sr-only" data-i18n="monthLabel">Pilih bulan</span><select id="month"></select></label><label class="select-field"><span class="sr-only" data-i18n="sortLabel">Urutkan tulisan</span><select id="sort"></select></label></div>
+      <div class="search-sections" id="search-sections" hidden><section class="search-group" id="search-article-group"><h3 id="search-article-heading"></h3><div class="search-article-results" id="search-article-results"></div></section><section class="search-group" id="search-media-group"><h3 id="search-media-heading"></h3><div class="search-media-results" id="search-media-results"></div></section></div>
+      <div class="archive-result"><span id="result-count" aria-live="polite"></span><span data-i18n="archiveNote">Berdasarkan jurnal magang · Dihimpun untuk penyerahan 31 Desember 2026</span></div>
+      <div class="archive-list" id="archive-list"></div><div class="empty-state" id="empty-state" hidden><span>⌕</span><strong data-i18n="emptyTitle">Tidak ada tulisan yang cocok.</strong><p data-i18n="emptyBody">Coba kata kunci atau filter lain.</p></div>
+      <div class="archive-footer"><p data-i18n="archiveFootnote">Arsip ini memuat catatan kegiatan yang tersedia dari 26 Agustus sampai 29 Desember 2026.</p><button type="button" id="show-more" class="button button-outline" data-i18n="showMore">Tampilkan lebih banyak ↓</button></div>
+    </div></section>
+    <section class="about-section section-pad" id="about" aria-labelledby="about-title"><div class="shell about-grid"><div class="about-portrait"><img src="/assets/profile-portrait.jpg" alt="Foto I Made Kristian Adinata di Living Lab FTK Undiksha" width="800" height="1200" loading="lazy" decoding="async"><span class="portrait-label">I MADE KRISTIAN ADINATA <span>↗</span></span></div><div class="about-copy"><span class="section-kicker" data-i18n="aboutKicker">04 / TENTANG PENULIS</span><h2 id="about-title" data-i18n="aboutTitle">Halo, saya Kristian.</h2><p data-i18n="aboutBody">Saya mahasiswa Ilmu Komputer di Universitas Pendidikan Ganesha. Blog ini berisi cerita proses magang saya di PT. Dago Engineering bersama Living Lab FTK Undiksha—tentang hal yang dipelajari, dicoba, dan dibangun. Proyek utama saya adalah QoS Monitoring yang memberi status hijau, kuning, atau merah pada setiap link jaringan multi-hop.</p><div class="about-facts"><div><span data-i18n="factStudy">STUDI</span><strong data-i18n="studyValue">Ilmu Komputer · Teknik Informatika · FTK Undiksha</strong></div><div><span>NIM</span><strong>2315101075</strong></div><div><span data-i18n="factPlace">TEMPAT MAGANG</span><strong>PT. Dago Engineering × Living Lab FTK Undiksha</strong></div><div><span data-i18n="factPeriod">PERIODE</span><strong data-i18n="periodValue">26 Agustus – 31 Desember 2026</strong></div></div><div class="about-logo-line"><img src="/assets/livinglab.png" alt="Logo Living Lab FTK Undiksha x Dago Engineering" width="537" height="465" loading="lazy" decoding="async"><span data-i18n="aboutPartner">Living Lab FTK Undiksha<br>× PT. Dago Engineering</span></div></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-grid"><div><strong>kristian<span class="brand-period">.</span></strong><p data-i18n="footerLine">Cerita kecil tentang belajar dan membangun.</p></div><div><span>© 2026 I Made Kristian Adinata</span><a href="#top" data-i18n="backTop">Kembali ke atas ↑</a></div></div></footer>
+</body>
+</html>

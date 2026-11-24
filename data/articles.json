@@ -1,0 +1,365 @@
+[
+  {
+    "slug": "enam-node-satu-monitor",
+    "cover_media_id": "node-hardware",
+    "date": "2026-09-08",
+    "entry_ids": [1, 2, 3, 6, 7, 8, 9, 10],
+    "category_id": "ESP32 & jaringan",
+    "category_en": "ESP32 & networking",
+    "headline_id": "Enam node, satu monitor, dan banyak cabut-colok",
+    "headline_en": "Six nodes, one monitor, and a lot of unplugging",
+    "summary_id": "Cerita awal saat aku mencoba memahami dan menguji jaringan ESP32 multi-hop di Living Lab.",
+    "summary_en": "The early days of learning and testing the ESP32 multi-hop network at the Living Lab.",
+    "lead_id": "Di awal magang, aku langsung berhadapan dengan jaringan ESP32 multi-hop di Living Lab. Kelihatannya sederhana dari luar: ada beberapa node yang saling terhubung. Begitu mulai mempelajarinya, aku sadar bahwa keenam node itu memakai kode yang berbeda. Aku perlu memahami peran masing-masing sebelum bisa yakin alur komunikasinya berjalan benar.",
+    "lead_en": "Early in my internship, I started working with the ESP32 multi-hop network at the Living Lab. From the outside it looked simple: several connected nodes. Once I got into the code, I found that each of the six nodes used a different program. I needed to understand what each one did before I could be confident about the communication flow.",
+    "sections": [
+      {
+        "heading_id": "Memahami alurnya satu node demi satu node",
+        "heading_en": "Understanding the flow, one node at a time",
+        "paragraphs_id": [
+          "Setelah pertemuan pertama dengan mentor Dago, aku mulai mempelajari node ESP32 dan mencoba menulis kode untuk keenam node. Aku juga mendiskusikan kode dengan AI sebagai bagian dari proses belajar. Sesudah mengunggahnya ke masing-masing node, aku menelusuri lagi alur program dan membandingkannya dengan rancangan jaringan multi-hop yang digunakan di Living Lab.",
+          "Yang perlu diperhatikan bukan hanya apakah sebuah node menyala. Aku harus melihat bagaimana pesan bergerak antar-node dan memastikan kode pada setiap node sesuai dengan perannya dalam jaringan. Kelima link L1–L5 yang menghubungkan ESP32 memakai ESP-NOW; dari Gateway, data diteruskan ke Raspberry Pi melalui MQTT."
+        ],
+        "paragraphs_en": [
+          "After my first meeting with the Dago mentor, I began studying the ESP32 nodes and trying to write code for all six of them. I also discussed the code with AI as part of learning. After uploading it to each node, I traced the program flow again and compared it with the multi-hop network design used in the Living Lab.",
+          "The question was more than whether a node turned on. I had to look at how messages moved between nodes and whether each node's code matched its role in the network. All five ESP32 links, L1–L5, use ESP-NOW; the Gateway then sends data to the Raspberry Pi through MQTT."
+        ]
+      },
+      {
+        "heading_id": "Satu monitor untuk bergantian mengubah kode",
+        "heading_en": "Taking turns with one monitor",
+        "paragraphs_id": [
+          "Bagian yang paling terasa sehari-hari adalah proses mengganti kode. Aku hanya menggunakan satu monitor, sementara kode tiap node berbeda. Jadi aku berkali-kali mencabut satu node, memasang node lain, mengubah atau mengunggah kode, lalu mengulanginya untuk node berikutnya. Pekerjaan kecil ini menjadi cukup panjang ketika harus dilakukan pada enam node.",
+          "Cara kerja seperti itu membuatku perlu lebih teliti mengingat node mana yang sedang kuperiksa. Jika ada perubahan pada satu bagian jaringan, aku harus meninjau lagi kaitannya dengan node yang lain."
+        ],
+        "paragraphs_en": [
+          "The most hands-on challenge was changing the code. I had only one monitor, while every node used different code. I repeatedly disconnected one node, connected another, changed or uploaded its code, and did the same for the next one. That small task took time when repeated across six nodes.",
+          "Working this way meant I had to pay close attention to which node I was checking. A change in one part of the network could lead me back to the other nodes as well."
+        ]
+      },
+      {
+        "heading_id": "Pengujian di lab punya kondisi sendiri",
+        "heading_en": "Testing inside a real lab",
+        "paragraphs_id": [
+          "Di Living Lab, kondisi sinyal tidak selalu ideal. Ada penghalang seperti besi dan ada kemungkinan interferensi dari sensor lain yang sudah terhubung ke Wi-Fi. Menurut pengamatanku, kondisi ini membuat status jaringan sedikit bermasalah pada beberapa kesempatan. Itu menjadi pengingat bahwa pengujian di ruangan nyata berbeda dari membaca alur di kode.",
+          "Pada pengujian 8 September, alur multi-hop sudah berjalan sesuai harapan, tetapi perhitungan beberapa parameternya masih salah. Jadi langkah berikutnya jelas: aku perlu membenahi angka-angka itu sebelum data jaringan bisa dipakai lebih lanjut."
+        ],
+        "paragraphs_en": [
+          "The signal conditions in the Living Lab were not always ideal. Metal obstacles and possible interference from other Wi-Fi-connected sensors were part of the environment. From what I observed, these conditions sometimes caused minor network status issues. It reminded me that testing in a real room is different from reading code.",
+          "In the 8 September test, the multi-hop flow worked as expected, but some parameter calculations were still wrong. That gave me a clear next step: fix the numbers before using the network data further."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "membenahi-angka-qos",
+    "cover_media_id": "qos-test",
+    "date": "2026-09-18",
+    "entry_ids": [10, 11, 12, 14, 15, 16, 17, 18],
+    "category_id": "Quality of Service",
+    "category_en": "Quality of Service",
+    "headline_id": "Saat alur jaringan benar, tetapi angka QoS belum",
+    "headline_en": "When the network flow worked but the QoS numbers did not",
+    "summary_id": "Dari pengujian yang menunjukkan perhitungan keliru sampai data QoS akhirnya bisa diambil.",
+    "summary_en": "From a test with incorrect calculations to collecting usable QoS data.",
+    "lead_id": "Pada 8 September, pengujian jaringan memberi dua kabar sekaligus. Alur komunikasi ESP32 multi-hop sudah benar, tetapi nilai parameter yang dihitung masih keliru. Buatku, ini menunjukkan bahwa jaringan yang tampak berjalan belum tentu sudah menghasilkan data yang bisa dipercaya.",
+    "lead_en": "The 8 September network test brought two findings at once. The ESP32 multi-hop communication flow was right, but the calculated parameter values were still wrong. For me, it showed that a network can appear to work without yet producing numbers I can rely on.",
+    "sections": [
+      {
+        "heading_id": "Mencari letak masalahnya",
+        "heading_en": "Looking for the source of the problem",
+        "paragraphs_id": [
+          "Sesudah pengujian itu, aku kembali memeriksa perhitungan parameter Quality of Service (QoS). Aku membahas kendalanya dengan pembimbing Living Lab dan mencoba mencari cara membenahinya, termasuk berdiskusi dengan AI untuk memahami kode. Proses ini berjalan berdampingan dengan kegiatan rutin di lab, jadi perbaikannya dilakukan bertahap.",
+          "Catatan harianku tidak merekam setiap perubahan kode secara rinci. Yang jelas, fokus pekerjaanku saat itu adalah memastikan angka yang keluar dari jaringan sesuai dengan parameter yang ingin diukur."
+        ],
+        "paragraphs_en": [
+          "After that test, I returned to the Quality of Service (QoS) calculations. I discussed the issue with the Living Lab supervisors and looked for ways to fix it, including using AI to understand the code. This work happened alongside routine lab duties, so the fixes came in stages.",
+          "My daily notes do not record every code change in detail. What they do show is that I was focused on making sure the network's numbers matched the parameters I intended to measure."
+        ]
+      },
+      {
+        "heading_id": "Titik balik pada 17 September",
+        "heading_en": "A turning point on 17 September",
+        "paragraphs_id": [
+          "Pada 17 September, aku mencatat bahwa perhitungan parameter QoS akhirnya berhasil dibenahi. Semua parameter sudah terhitung dengan baik, termasuk latency yang sebelumnya ikut menjadi perhatian. Itu adalah kemajuan penting setelah beberapa hari mencoba memperbaiki hasil pengujian.",
+          "Keesokan harinya, aku mengambil data QoS dari jaringan multi-hop. Antar-node ESP32 menggunakan ESP-NOW, lalu Gateway mengirim data ke Raspberry Pi melalui MQTT. Data tersimpan di Raspberry Pi Living Lab dan kemudian menjadi sumber yang dibaca dashboard. Tahap ini memberiku bahan nyata untuk memikirkan cara menampilkannya."
+        ],
+        "paragraphs_en": [
+          "On 17 September, I recorded that the QoS calculations had finally been corrected. The parameters were being calculated properly, including latency, which had been part of the concern. That was an important step after several days of working through the test results.",
+          "The next day, I collected QoS data from the multi-hop network. The ESP32 nodes use ESP-NOW, and the Gateway sends data to the Raspberry Pi through MQTT. The data was stored on the Living Lab's Raspberry Pi and later became the source read by the dashboard. That gave me real material to think about how to present it."
+        ]
+      },
+      {
+        "heading_id": "Pelajaran dari angka yang salah",
+        "heading_en": "What incorrect numbers taught me",
+        "paragraphs_id": [
+          "Pengalaman ini membuatku lebih hati-hati saat melihat hasil sebuah sistem. Sebelum membahas grafik atau dashboard, aku perlu memastikan data dasarnya memang masuk akal. Kalau perhitungannya keliru, tampilan yang rapi pun tidak akan banyak membantu orang memahami kondisi jaringan.",
+          "Pekerjaan memperbaiki QoS juga menjadi jembatan antara eksperimen node ESP32 dan rencana dashboard monitoring yang mulai kubahas bersama mentor setelahnya. Data yang sudah benar kemudian menjadi dasar untuk menampilkan kualitas tiap link jaringan multi-hop sebagai hijau (Good), kuning (Fair), atau merah (Poor)."
+        ],
+        "paragraphs_en": [
+          "This experience made me more careful when looking at a system's output. Before talking about charts or a dashboard, I needed to make sure the underlying data made sense. If the calculations were wrong, even a polished display would not help someone understand the network.",
+          "Fixing QoS also connected my ESP32 experiments to the monitoring dashboard I would begin discussing with my mentors next. The corrected data later became the basis for showing each multi-hop network link as green (Good), yellow (Fair), or red (Poor)."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "living-lab-lebih-dari-kode",
+    "cover_media_id": "lab-team-hydroponics",
+    "date": "2026-11-20",
+    "entry_ids": [5, 15, 19, 20, 21, 22, 24, 25, 27, 38, 39, 40, 43, 51, 52, 55, 58, 59, 60, 61, 62, 63, 64],
+    "category_id": "Kehidupan Living Lab",
+    "category_en": "Life in the Living Lab",
+    "headline_id": "Living Lab ternyata bukan cuma soal kode",
+    "headline_en": "The Living Lab was about more than code",
+    "summary_id": "Piket, kolam ikan, hidroponik, memperbaiki Wi-Fi, hingga menyiapkan dan mengadakan open house Living Lab.",
+    "summary_en": "Lab duty, fish ponds, hydroponics, a Wi-Fi repair, and preparing and hosting a Living Lab open house.",
+    "lead_id": "Kalau hanya melihat proyek ESP32 dan dashboard, mungkin kesannya magangku di Living Lab selalu berlangsung di depan layar. Catatan harianku justru menunjukkan sisi lain: ada kegiatan rutin untuk menjaga lab tetap berjalan, ada pekerjaan di kolam dan hidroponik, dan ada kesempatan melihat masalah langsung di lapangan.",
+    "lead_en": "Looking only at the ESP32 and dashboard project, it might seem that my Living Lab internship happened entirely in front of a screen. My daily notes tell another story: routine work to keep the lab running, tasks around the pond and hydroponics, and a chance to see a problem in the field.",
+    "sections": [
+      {
+        "heading_id": "Rutinitas yang menjaga lab berjalan",
+        "heading_en": "The routines that keep the lab running",
+        "paragraphs_id": [
+          "Saat piket, aku mengecek TDS, pH, dan suhu pada hidroponik serta kolam ikan. Aku juga memeriksa tegangan listrik dan mengisi checklist SOP Living Lab. Kegiatan seperti ini muncul beberapa kali dalam jurnal, termasuk ketika aku sedang berusaha membenahi perhitungan QoS.",
+          "Rutinitas itu membuat hari magangku tidak hanya berisi satu proyek. Ada sistem yang harus dipantau setiap hari, dan pekerjaan teknis yang sedang kukembangkan berjalan di tengah kebutuhan operasional tersebut."
+        ],
+        "paragraphs_en": [
+          "On lab duty, I checked TDS, pH, and temperature in the hydroponics and fish pond areas. I also checked electrical voltage and completed the Living Lab SOP checklist. This routine appears several times in my journal, including while I was working on the QoS calculations.",
+          "It meant my internship days were not devoted to a single project. Existing systems needed daily attention, and my technical work took place alongside those operational needs."
+        ]
+      },
+      {
+        "heading_id": "Dari kolam ikan sampai selada di Tembuku, Kintamani",
+        "heading_en": "From the fish pond to lettuce in Tembuku, Kintamani",
+        "paragraphs_id": [
+          "Pada September, aku ikut menguras dan membersihkan kolam ikan, sekaligus membantu mengetahui ukuran dan berat ikan. Beberapa hari kemudian, aku mengikuti survei tanaman selada di Tembuku, Kintamani untuk memahami masalah dan kendala yang berkaitan dengan selada di Living Lab. Hasil surveinya lalu disampaikan dalam pertemuan mingguan.",
+          "Di awal Oktober, aku juga mencatat kegiatan mengambil bibit ikan baru di Gerokgak untuk budidaya di Smart Fish Living Lab. Rangkaian kegiatan itu memberiku gambaran bahwa Living Lab menghubungkan perangkat, data, dan pekerjaan lapangan."
+        ],
+        "paragraphs_en": [
+          "In September, I helped drain and clean the fish pond while checking the fish's size and weight. A few days later, I joined a lettuce survey in Tembuku, Kintamani to understand problems and constraints related to the lettuce at the Living Lab. The survey findings were then shared in a weekly meeting.",
+          "At the start of October, I also recorded collecting new fish fry in Gerokgak for cultivation in the Smart Fish Living Lab. These activities showed me how the Living Lab connects devices and data with work in the field."
+        ]
+      },
+      {
+        "heading_id": "Menceritakan pekerjaan yang berlangsung di dalamnya",
+        "heading_en": "Sharing what happens inside the lab",
+        "paragraphs_id": [
+          "Ada pula pekerjaan yang berkaitan dengan komunikasi. Setiap Selasa aku membuat konten sebagai bagian dari piket Living Lab. Aku juga mendampingi beberapa open house, termasuk kegiatan Semestawan pada 13 November. Pada 15–19 November, aku menyiapkan materi, demonstrasi, dan alur penjelasan untuk open house yang kuadakan sendiri pada 20 November.",
+          "Saat open house berlangsung, aku memperkenalkan jaringan multi-hop dan mendemonstrasikan dashboard QoS Monitoring. Aku menjelaskan cara dashboard menampilkan kualitas setiap link sebagai hijau (Good), kuning (Fair), atau merah (Poor), lalu berdiskusi dan menjawab pertanyaan peserta.",
+          "Buatku, sisi ini penting untuk dicatat dalam blog magang. Pengembangan jaringan memang menjadi fokus teknisku, tetapi pengalaman di Living Lab juga dibentuk oleh orang, rutinitas, dan kebutuhan nyata di sekitarnya."
+        ],
+        "paragraphs_en": [
+          "Some work was about communication too. Every Tuesday, creating content was part of my Living Lab duty. I also supported several open house events, including Semestawan's event on 13 November. From 15–19 November, I prepared the material, demonstration, and explanation flow for the open house I would host on 20 November.",
+          "During my open house, I introduced the multi-hop network and demonstrated the QoS Monitoring dashboard. I explained how it shows each link as green (Good), yellow (Fair), or red (Poor), then discussed the project and answered participants' questions.",
+          "I want this side of the internship to be part of the blog. Network development was my technical focus, but the people, routines, and practical needs around it also shaped my time in the Living Lab."
+        ]
+      },
+      {
+        "heading_id": "Saat Wi-Fi mati karena semut",
+        "heading_en": "When ants brought down the Wi-Fi",
+        "paragraphs_id": [
+          "Pada 10 November, di sela mengerjakan klasifikasi latency untuk dashboard, Wi-Fi Living Lab sempat mati. Aku menelusuri sambungannya dan menemukan kabel pada PoE injector telah digigit semut. Setelah kabel dan sambungannya kubenahi, jaringan bisa digunakan lagi.",
+          "Kejadian ini cukup membekas. Aku sedang membuat sistem untuk membaca kualitas link dari angka-angka QoS, tetapi gangguan yang kutemui hari itu justru berasal dari kabel fisik. Sejak itu aku makin ingat untuk memeriksa sambungan dan perangkat lebih dulu saat jaringan bermasalah."
+        ],
+        "paragraphs_en": [
+          "On 10 November, while I was working on latency classification for the dashboard, the Living Lab Wi-Fi went down. I traced the connection and found that ants had chewed the cable connected to the PoE injector. After I repaired the cable and its connection, the network was usable again.",
+          "That small incident stayed with me. I was building a system to read link quality through QoS numbers, yet the problem I faced that day came from a physical cable. It reminded me to check connections and hardware first whenever the network acts up."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "merancang-dashboard-qos",
+    "cover_media_id": "proposal",
+    "date": "2026-10-16",
+    "entry_ids": [11, 23, 26, 29, 30, 31, 32, 34, 35, 36, 37, 38],
+    "category_id": "Data & dashboard",
+    "category_en": "Data & dashboard",
+    "headline_id": "Sebelum mendesain dashboard, aku perlu memahami datanya",
+    "headline_en": "Before designing the dashboard, I needed to understand the data",
+    "summary_id": "Dari proposal, batasan penggunaan Raspberry Pi, sampai membaca struktur data QoS.",
+    "summary_en": "From the proposal and Raspberry Pi constraint to reading the QoS data structure.",
+    "lead_id": "Setelah data QoS mulai terkumpul, pertanyaanku bergeser: bagaimana orang bisa membaca kondisi jaringan tanpa harus membuka seluruh data mentah? Aku membuat QoS Monitoring untuk menunjukkan status kualitas setiap link pada jaringan multi-hop melalui indikator hijau (Good), kuning (Fair), dan merah (Poor). Pembahasan dashboard ini mulai terasa konkret setelah proposal magangku disetujui. Namun sebelum menggambar tampilan, aku perlu memahami data dan batasan sistem yang sudah ada.",
+    "lead_en": "Once QoS data was being collected, my question changed: how could someone understand the network without opening all the raw data? I built QoS Monitoring to show the quality of each link in the multi-hop network with green (Good), yellow (Fair), and red (Poor) indicators. The dashboard became more concrete after my internship proposal was approved. But before drawing the interface, I needed to understand the data and the constraints of the existing system.",
+    "sections": [
+      {
+        "heading_id": "Raspberry Pi menyimpan data, tetapi bukan tempat dashboard",
+        "heading_en": "The Raspberry Pi stored data, but not the dashboard",
+        "paragraphs_id": [
+          "Data dari link ESP32 L1–L5 dikirim melalui ESP-NOW. Gateway meneruskannya ke Raspberry Pi Living Lab melalui MQTT, dan data yang tersimpan di sana menjadi sumber dashboard. Namun pembimbing atau ketua Living Lab tidak mengizinkan dashboard dijalankan di Raspberry Pi. Alasannya masuk akal: perangkat itu sudah menyimpan banyak data, sehingga beban proses tambahan dikhawatirkan membuatnya terlalu berat.",
+          "Batasan ini menjadi bagian dari perencanaan proyekku. Dashboard perlu membaca data yang diambil dari Raspberry Pi tanpa menjalankan seluruh aplikasi di perangkat tersebut. Pada tahap ini, aku berfokus dulu pada kebutuhan informasi yang harus ditampilkan."
+        ],
+        "paragraphs_en": [
+          "Data on ESP32 links L1–L5 travels through ESP-NOW. The Gateway forwards it to the Living Lab's Raspberry Pi through MQTT, and the data stored there becomes the dashboard's source. But the Living Lab supervisor or lead did not allow the dashboard to run on the Raspberry Pi. The reason was practical: it already held a lot of data, and extra processing could make it too heavily loaded.",
+          "That constraint became part of my project planning. The dashboard needed to read data taken from the Raspberry Pi without running the whole application on that device. At this stage, I focused first on the information the dashboard needed to show."
+        ]
+      },
+      {
+        "heading_id": "Memilih informasi yang benar-benar perlu dilihat",
+        "heading_en": "Choosing the information worth showing",
+        "paragraphs_id": [
+          "Sesudah proposal magang disetujui, aku mulai mempelajari tujuan dashboard dan data sumbernya. Parameter utama yang dianalisis adalah latency, jitter, packet loss, dan RSSI. Aku juga meninjau timestamp, Link ID, source node, destination node, throughput, dan LQI pada record data agar tahu mana yang relevan untuk visualisasi.",
+          "Link ID menjadi penting karena setiap hubungan komunikasi perlu dibaca secara terpisah. Jika seluruh data dicampur menjadi satu tampilan, pengguna akan sulit melihat link mana yang sedang baik atau bermasalah. Karena itu aku meninjau konsistensi timestamp, format angka, dan identitas link sebelum merancang komponen visual."
+        ],
+        "paragraphs_en": [
+          "After my internship proposal was approved, I started studying the dashboard's purpose and its source data. The main parameters I analyzed were latency, jitter, packet loss, and RSSI. I also reviewed timestamps, Link IDs, source and destination nodes, throughput, and LQI in the data records to decide what was useful for visualization.",
+          "Link IDs mattered because each communication link needed to be understood separately. Mixing all data into one view would make it harder to see which link was doing well or having trouble. I therefore reviewed timestamp consistency, numeric formats, and link identities before designing visual components."
+        ]
+      },
+      {
+        "heading_id": "Memeriksa data sebelum menggambar tampilan",
+        "heading_en": "Checking the data before drawing the interface",
+        "paragraphs_id": [
+          "Pada pertengahan Oktober, aku memeriksa struktur record data QoS, memilih kolom yang dibutuhkan, dan menyesuaikan format angka agar bisa diproses. Aku juga mengecek timestamp dan Link ID supaya data dari setiap hubungan komunikasi dapat dipisahkan dengan benar.",
+          "Pekerjaan ini memang belum menghasilkan layar dashboard yang bisa dilihat orang. Namun bagiku, memahami bentuk dan keterbatasan data adalah langkah yang perlu dilakukan sebelum memutuskan tabel, indikator, atau grafik apa yang akan dibuat."
+        ],
+        "paragraphs_en": [
+          "In mid-October, I examined the QoS data records, selected the columns I needed, and checked numeric formats so the values could be processed. I also checked timestamps and Link IDs to make sure data from each communication link could be separated correctly.",
+          "This work did not yet produce a dashboard screen anyone could view. But to me, understanding the shape and limits of the data was a necessary step before choosing tables, indicators, or charts."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tiga-bagian-dashboard",
+    "cover_media_id": "qos-link-status",
+    "date": "2026-10-30",
+    "entry_ids": [39, 40, 41, 42, 43, 44, 45, 46, 47, 48],
+    "category_id": "Desain antarmuka",
+    "category_en": "Interface design",
+    "headline_id": "Merancang dashboard yang bisa dibaca sekilas",
+    "headline_en": "Designing a dashboard you can read at a glance",
+    "summary_id": "Merancang status hijau, kuning, dan merah untuk tiap link, bersama analisis stabilitas dan riwayat QoS.",
+    "summary_en": "Designing green, yellow, and red status indicators for each link, alongside stability analysis and QoS history.",
+    "lead_id": "Setelah mengenal data sumbernya, aku mulai menyusun halaman utama dashboard. Tantangannya adalah membuat kondisi jaringan ESP32 multi-hop mudah dibaca tanpa menghilangkan detail penting. Dari catatan 19–30 Oktober, pekerjaanku masih berupa rancangan struktur, tabel, indikator, dan grafik.",
+    "lead_en": "After getting to know the source data, I began planning the dashboard's main page. The challenge was to make the ESP32 multi-hop network readable without losing important details. My notes from 19–30 October cover the design of its structure, tables, indicators, and charts.",
+    "sections": [
+      {
+        "heading_id": "Mulai dari pertanyaan pengguna",
+        "heading_en": "Starting with the reader's questions",
+        "paragraphs_id": [
+          "Aku membayangkan orang yang membuka dashboard ingin segera tahu kondisi jaringan, bukan membaca seluruh baris data satu per satu. Karena itu aku merancang pembagian area informasi dan alur dari pembacaan data sampai status kualitas link ditampilkan.",
+          "Rancangan utamanya kubagi menjadi tiga bagian: Real-Time QoS Status, Link Stability Analysis, dan QoS History. Masing-masing punya pertanyaan yang berbeda: bagaimana kondisi saat ini, link mana yang cenderung stabil atau bermasalah, dan bagaimana nilainya berubah sepanjang waktu."
+        ],
+        "paragraphs_en": [
+          "I imagined someone opening the dashboard to understand the network quickly, rather than reading every data row. So I planned the information areas and the flow from reading data to displaying link quality status.",
+          "I divided the main design into three parts: Real-Time QoS Status, Link Stability Analysis, and QoS History. Each answered a different question: what is happening now, which links tend to be stable or problematic, and how values change over time."
+        ]
+      },
+      {
+        "heading_id": "Status yang mudah dipindai",
+        "heading_en": "Status that is easy to scan",
+        "paragraphs_id": [
+          "Untuk bagian real-time, aku merancang tabel yang menampilkan timestamp, Link ID, latency, jitter, packet loss, RSSI, dan status kualitas komunikasi. Setiap link mendapat indikator hijau untuk Good, kuning untuk Fair, atau merah untuk Poor, sehingga kondisinya bisa dikenali tanpa membaca angka mentah satu per satu.",
+          "Pada tahap ini, aku masih menentukan posisi tabel, kartu informasi, header, dan identitas Living Lab di halaman. Tujuannya sederhana: pengguna bisa melihat informasi penting lebih dulu, lalu masuk ke detail bila diperlukan."
+        ],
+        "paragraphs_en": [
+          "For the real-time section, I designed a table for timestamps, Link IDs, latency, jitter, packet loss, RSSI, and communication quality status. Each link would have a green indicator for Good, yellow for Fair, or red for Poor, so its condition could be recognized without reading every raw value.",
+          "At this stage, I was still deciding where the table, information cards, header, and Living Lab identity would sit on the page. The aim was simple: show the important information first, with details available when needed."
+        ]
+      },
+      {
+        "heading_id": "Melihat pola, bukan hanya satu momen",
+        "heading_en": "Seeing a pattern, not just one moment",
+        "paragraphs_id": [
+          "Bagian Link Stability Analysis kurancang untuk merangkum informasi seperti Most Stable Link dan Most Problematic Link berdasarkan data historis. Sementara itu, QoS History dirancang sebagai grafik perubahan parameter dengan sumbu waktu, parameter yang dapat dipilih, dan pembeda antar Link ID.",
+          "Sampai 30 Oktober, fokus pekerjaanku masih pada perancangan. Tahap implementasi yang berlangsung setelahnya tercatat dalam arsip harian November dan Desember."
+        ],
+        "paragraphs_en": [
+          "I designed Link Stability Analysis to summarize historical information such as the Most Stable Link and Most Problematic Link. QoS History, meanwhile, was planned as a chart of changing parameters, with a time axis, selectable metrics, and a way to distinguish Link IDs.",
+          "As of 30 October, my work was still focused on design. The implementation that followed is recorded in the November and December daily archive."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dari-data-menjadi-dashboard",
+    "cover_media_id": "dashboard-nov07",
+    "date": "2026-12-10",
+    "entry_ids": [49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78],
+    "category_id": "Implementasi dashboard",
+    "category_en": "Dashboard implementation",
+    "headline_id": "Dari data QoS menjadi dashboard yang bisa dipakai",
+    "headline_en": "Turning QoS data into a usable dashboard",
+    "summary_id": "Membangun dashboard yang menampilkan kualitas tiap link sebagai hijau, kuning, atau merah, lalu menguji dan mendokumentasikannya.",
+    "summary_en": "Building a dashboard that shows each link as green, yellow, or red, then testing and documenting it.",
+    "lead_id": "Setelah beberapa minggu menggambar rancangan, aku mulai mengubah data jaringan menjadi tampilan yang bisa dibaca orang lain. Pekerjaan dari November sampai awal Desember bergerak bertahap: menyiapkan aplikasi, membaca data, menyusun indikator, membuat grafik, lalu memeriksa apakah hasilnya sesuai dengan sumber.",
+    "lead_en": "After weeks of planning the interface, I began turning network data into something other people could read. From November to early December, the work moved step by step: setting up the app, reading the data, building indicators and charts, then checking them against the source.",
+    "sections": [
+      {
+        "heading_id": "Dari berkas data ke status real-time",
+        "heading_en": "From data files to real-time status",
+        "paragraphs_id": [
+          "Pada awal November, aku menyiapkan struktur aplikasi monitoring berbasis Python di komputer pengembangan. Dashboard mengambil data QoS yang tersimpan di Raspberry Pi, bukan berjalan di Raspberry Pi itu sendiri. Sesudah alur pembacaan data berjalan, aku menyesuaikan format angka, memilih kolom yang diperlukan, dan memisahkan record berdasarkan Link ID.",
+          "Dari sana, aku menyusun tabel Real-Time QoS Status. Setiap baris memuat waktu, identitas link, latency, jitter, packet loss, RSSI, dan status kualitas komunikasi. Aku lalu mengecek urutan data dan tampilan nilainya supaya tabel lebih mudah dipindai."
+        ],
+        "paragraphs_en": [
+          "In early November, I set up the Python monitoring app on the development computer. The dashboard reads QoS data stored on the Raspberry Pi rather than running on that device. Once the data loading worked, I adjusted number formats, selected the needed columns, and separated records by Link ID.",
+          "From there, I built the Real-Time QoS Status table. Each row showed time, link identity, latency, jitter, packet loss, RSSI, and communication quality. I checked the order of the records and how the values appeared so the table was easier to scan."
+        ]
+      },
+      {
+        "heading_id": "Mengubah angka menjadi kategori link",
+        "heading_en": "Turning numbers into link categories",
+        "paragraphs_id": [
+          "Nilai mentah saja belum cukup untuk menjelaskan kondisi jaringan. Aku menerapkan batas nilai untuk latency, jitter, packet loss, dan RSSI sehingga setiap parameter dapat masuk kategori Good, Fair, atau Poor. Di dashboard, status kualitas akhir setiap link ditampilkan sebagai hijau (Good), kuning (Fair), atau merah (Poor).",
+          "Sesudah klasifikasi tiap parameter diperiksa, aku menggabungkannya dengan Worst Parameter Rule: status akhir sebuah link mengikuti kategori terendah dari parameter yang dinilai. Dengan cara itu, satu nilai yang buruk tidak tertutup oleh angka lain yang terlihat baik."
+        ],
+        "paragraphs_en": [
+          "Raw values alone did not explain the network's condition. I applied thresholds to latency, jitter, packet loss, and RSSI so each parameter could be classified as Good, Fair, or Poor. The dashboard displays each link's final quality status as green (Good), yellow (Fair), or red (Poor).",
+          "After checking each parameter's classification, I combined them using the Worst Parameter Rule: a link's final status follows its lowest parameter category. That way, one poor value is not hidden by other numbers that look good."
+        ],
+        "threshold_table": {
+          "title_id": "Ambang klasifikasi jaringan menurut standar TIPHON",
+          "title_en": "Network classification thresholds based on the TIPHON standard",
+          "columns_id": ["Kategori", "RSSI (dBm)", "Latency (ms)", "Packet loss (%)", "Jitter (ms)"],
+          "columns_en": ["Category", "RSSI (dBm)", "Latency (ms)", "Packet loss (%)", "Jitter (ms)"],
+          "rows": [
+            {"status": "good", "label": "Good", "values_id": ["> −65", "< 150", "0–14", "< 75"], "values_en": ["> −65", "< 150", "0–14", "< 75"]},
+            {"status": "fair", "label": "Fair", "values_id": ["−80 sampai −65", "150–450", "15–24", "75–125"], "values_en": ["−80 to −65", "150–450", "15–24", "75–125"]},
+            {"status": "poor", "label": "Poor", "values_id": ["< −80", "> 450", "> 25", "> 125"], "values_en": ["< −80", "> 450", "> 25", "> 125"]}
+          ],
+          "note_id": "Status akhir setiap link mengikuti Worst Parameter Rule: kategori terendah dari keempat parameter menjadi status link.",
+          "note_en": "Each link's final status follows the Worst Parameter Rule: the lowest category among the four parameters becomes the link status."
+        }
+      },
+      {
+        "heading_id": "Membaca perubahan melalui QoS History",
+        "heading_en": "Reading changes with QoS History",
+        "paragraphs_id": [
+          "Bagian QoS History membantuku melihat kondisi jaringan sebagai rangkaian waktu, bukan hanya satu pembacaan terbaru. Aku mengelompokkan data historis menurut waktu dan Link ID, lalu membuat grafik untuk perubahan parameter QoS.",
+          "Aku menambahkan pilihan parameter agar pengguna dapat berpindah antara latency, jitter, packet loss, dan RSSI. Label, legenda, rentang nilai, dan sumbu waktu kemudian disesuaikan supaya setiap link dapat dibedakan dengan jelas."
+        ],
+        "paragraphs_en": [
+          "QoS History helped me see the network as a sequence over time rather than only its latest reading. I grouped historical records by time and Link ID, then built charts for changes in QoS parameters.",
+          "I added a parameter selector so readers could switch between latency, jitter, packet loss, and RSSI. I adjusted labels, legends, value ranges, and the time axis to make each link easier to distinguish."
+        ]
+      },
+      {
+        "heading_id": "Mencari link yang stabil dan bermasalah",
+        "heading_en": "Finding stable and problematic links",
+        "paragraphs_id": [
+          "Untuk Link Stability Analysis, aku meninjau data historis setiap link secara terpisah. Aku menghitung rata-rata, nilai minimum dan maksimum, serta standard deviation untuk melihat variasi performa dari waktu ke waktu.",
+          "Hasil tersebut dipakai bersama klasifikasi Good, Fair, dan Poor untuk mengidentifikasi Most Stable Link dan Most Problematic Link. Ringkasannya lalu kutempatkan pada kartu informasi di dashboard agar mudah ditemukan tanpa membaca seluruh data mentah."
+        ],
+        "paragraphs_en": [
+          "For Link Stability Analysis, I reviewed each link's historical records separately. I calculated averages, minimum and maximum values, and standard deviation to see how performance varied over time.",
+          "I used those results alongside the Good, Fair, and Poor classifications to identify the Most Stable Link and Most Problematic Link. I placed the summary in dashboard cards so it could be found without reading every raw record."
+        ]
+      },
+      {
+        "heading_id": "Menguji hasil dan menyiapkan dokumentasi",
+        "heading_en": "Testing the result and preparing documentation",
+        "paragraphs_id": [
+          "Pada akhir November dan awal Desember, aku menguji kembali tampilan monitoring, klasifikasi, grafik historis, dan analisis kestabilan. Aku membandingkan angka di dashboard dengan data sumber serta memeriksa timestamp dan Link ID agar informasi yang ditampilkan sesuai.",
+          "Sesudah penyesuaian antarmuka dan pengujian ulang, aku merapikan struktur kode, menulis panduan penggunaan, dan melakukan simulasi alur monitoring. Pada 10 Desember, catatan harianku mencatat finalisasi dashboard dan persiapan materi untuk pelaporan hasil magang."
+        ],
+        "paragraphs_en": [
+          "In late November and early December, I retested the monitoring view, classification, historical charts, and stability analysis. I compared dashboard values with the source data and checked timestamps and Link IDs so the displayed information matched.",
+          "After interface refinements and another round of testing, I tidied the code, wrote usage documentation, and simulated the monitoring flow. On 10 December, my daily notes record dashboard finalization and preparation of materials for the internship report."
+        ]
+      }
+    ]
+  }
+]
