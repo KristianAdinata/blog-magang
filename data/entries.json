@@ -387,25 +387,25 @@
     "id": 65,
     "date": "2026-11-23",
     "title_id": "Implementasi Link Stability Analysis",
-    "body_id": "Menganalisis metode yang digunakan untuk mengevaluasi kestabilan communication link berdasarkan data historis QoS. Mempelajari penggunaan hasil klasifikasi Good, Fair, dan Poor serta statistik deskriptif dalam proses analisis kestabilan link."
+    "body_id": "Menganalisis cara mengevaluasi kestabilan link dari data historis QoS, termasuk penggunaan kategori Good, Fair, dan Poor serta statistik deskriptif. Hari itu aku juga mulai membantu tim Dago Engineering dalam pemasangan panel surya di Living Lab."
   },
   {
     "id": 66,
     "date": "2026-11-24",
     "title_id": "Implementasi Link Stability Analysis",
-    "body_id": "Mengimplementasikan proses perhitungan nilai rata-rata, minimum, dan maksimum dari parameter QoS pada data historis. Menyesuaikan proses perhitungan berdasarkan masing-masing Link ID sehingga performa setiap link dapat dianalisis secara terpisah. Seperti setiap hari Selasa, aku juga menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
+    "body_id": "Mengimplementasikan proses perhitungan nilai rata-rata, minimum, dan maksimum dari parameter QoS pada data historis. Menyesuaikan proses perhitungan berdasarkan masing-masing Link ID sehingga performa setiap link dapat dianalisis secara terpisah. Aku juga kembali membantu tim Dago memasang panel surya. Seperti setiap hari Selasa, aku menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH, lalu mengisi checklist SOP."
   },
   {
     "id": 67,
     "date": "2026-11-25",
     "title_id": "Implementasi Link Stability Analysis",
-    "body_id": "Mengimplementasikan perhitungan standard deviation untuk mengetahui tingkat variasi data QoS pada setiap communication link. Melakukan pengecekan terhadap hasil perhitungan dan hubungan nilai variasi dengan kestabilan komunikasi."
+    "body_id": "Mengimplementasikan perhitungan deviasi standar untuk melihat seberapa besar variasi data QoS pada setiap link. Aku mengecek hasil hitungnya dan hubungannya dengan kestabilan komunikasi. Selain mengerjakan dashboard, aku melanjutkan kegiatan di lapangan dengan membantu tim Dago memasang panel surya di Living Lab."
   },
   {
     "id": 68,
     "date": "2026-11-26",
     "title_id": "Implementasi Link Stability Analysis",
-    "body_id": "Mengembangkan proses identifikasi Most Stable Link dan Most Problematic Link berdasarkan data historis dan hasil klasifikasi. Menyesuaikan logika pemilihan link dengan parameter dan kriteria analisis yang telah ditentukan."
+    "body_id": "Mengembangkan cara memilih Most Stable Link dan Most Problematic Link berdasarkan data historis, hasil klasifikasi, serta kriteria analisis yang sudah ditentukan. Di Living Lab aku juga kembali membantu tim Dago memasang panel surya, menutup rangkaian kegiatan yang kuikuti sejak 23 November."
   },
   {
     "id": 69,
@@ -470,20 +470,20 @@
   {
     "id": 79,
     "date": "2026-12-15",
-    "title_id": "Piket Rutin Living Lab",
-    "body_id": "Menjalankan piket rutin hari Selasa di Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, lalu mengisi checklist SOP."
+    "title_id": "Penyusunan Laporan Akhir Magang",
+    "body_id": "Mulai menulis bagian pelaksanaan magang. Aku menyusun cerita dari pengujian jaringan ESP32 multi-hop sampai pengembangan dashboard QoS Monitoring agar hubungan keduanya jelas di laporan. Aku juga menjalankan piket Selasa dengan membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, lalu mengisi checklist SOP."
   },
   {
     "id": 80,
     "date": "2026-12-22",
-    "title_id": "Piket Rutin Living Lab",
-    "body_id": "Menjalankan piket rutin hari Selasa di Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, lalu mengisi checklist SOP."
+    "title_id": "Pembuatan Blog Magang",
+    "body_id": "Menata arsip harian di blog. Aku mencocokkan tanggal dan judul supaya pembaca bisa mengikuti urutan kegiatan, lalu merapikan versi Indonesia dan Inggris. Saat piket Selasa, aku juga membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, lalu mengisi checklist SOP."
   },
   {
     "id": 81,
     "date": "2026-12-29",
-    "title_id": "Piket Rutin Living Lab",
-    "body_id": "Menjalankan piket rutin hari Selasa di Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, lalu mengisi checklist SOP."
+    "title_id": "Penyusunan Business Plan Dago",
+    "body_id": "Merapikan bagian pelaksanaan dalam laporan business plan untuk Dago. Aku menyusun urutan langkah dan kebutuhan yang perlu dijelaskan di tiap tahap. Aku juga menjalankan piket Selasa dengan membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, lalu mengisi checklist SOP."
   },
   {
     "id": 82,
@@ -500,13 +500,79 @@
   {
     "id": 84,
     "date": "2026-12-18",
-    "title_id": "Open House Living Lab",
-    "body_id": "Mendampingi Dian saat open house di Living Lab."
+    "title_id": "Penyusunan Laporan Akhir Magang",
+    "body_id": "Membaca ulang laporan akhir magang dan laporan untuk Dago. Aku merapikan format, memeriksa keterangan gambar, dan menyusun lampiran supaya keduanya siap dikumpulkan. Di hari yang sama, aku juga mendampingi Dian saat open house di Living Lab."
   },
   {
     "id": 85,
     "date": "2026-12-25",
-    "title_id": "Open House Living Lab",
-    "body_id": "Menemani Bayu saat open house di Living Lab."
+    "title_id": "Pembuatan Blog Magang",
+    "body_id": "Meninjau kembali isi blog dan merapikan judul, tanggal, serta keterangan foto yang masih perlu disesuaikan. Aku ingin halaman arsip mudah dibaca ketika blog dibagikan. Hari ini aku juga menemani Bayu saat open house di Living Lab."
+  },
+  {
+    "id": 86,
+    "date": "2026-12-14",
+    "title_id": "Penyusunan Laporan Akhir Magang",
+    "body_id": "Mengawali penyusunan dua laporan, satu untuk kampus dan satu untuk Dago Engineering. Aku mengumpulkan catatan kegiatan, foto, dan tangkapan layar dashboard, lalu membuat kerangka untuk menentukan bahan yang cocok bagi masing-masing laporan."
+  },
+  {
+    "id": 87,
+    "date": "2026-12-16",
+    "title_id": "Penyusunan Laporan Akhir Magang",
+    "body_id": "Melanjutkan laporan dengan menulis bagian hasil proyek. Aku menyiapkan diagram topologi dan tangkapan layar dashboard untuk membantu menjelaskan bagaimana data QoS diubah menjadi status kualitas pada tiap link."
+  },
+  {
+    "id": 88,
+    "date": "2026-12-17",
+    "title_id": "Penyusunan Laporan Akhir Magang",
+    "body_id": "Mengerjakan laporan akhir untuk Dago Engineering dengan merangkum pekerjaan di Living Lab dan hasil proyek QoS Monitoring. Aku meninjau ulang laporan untuk kampus juga agar penjelasan teknis dan urutan kegiatan di kedua dokumen tetap konsisten."
+  },
+  {
+    "id": 89,
+    "date": "2026-12-21",
+    "title_id": "Pembuatan Blog Magang",
+    "body_id": "Mulai menyusun blog magang dari catatan yang sudah terkumpul. Aku mengelompokkan bahan menjadi cerita proyek, arsip harian, dan galeri supaya pengalaman di Living Lab bisa dibaca lewat topik maupun tanggal."
+  },
+  {
+    "id": 90,
+    "date": "2026-12-23",
+    "title_id": "Pembuatan Blog Magang",
+    "body_id": "Memilih foto untuk melengkapi cerita di blog. Aku menempatkan dokumentasi di catatan yang sesuai dan menulis keterangan singkat agar pembaca tahu kegiatan yang ditampilkan."
+  },
+  {
+    "id": 91,
+    "date": "2026-12-24",
+    "title_id": "Pembuatan Blog Magang",
+    "body_id": "Merapikan tampilan blog dan menelusuri alurnya dari beranda ke artikel, arsip, dan galeri. Fokusku hari ini memastikan tulisan mudah dibaca, pilihan bahasa mudah ditemukan, dan tautan mengarah ke halaman yang sesuai."
+  },
+  {
+    "id": 92,
+    "date": "2026-12-26",
+    "title_id": "Penyusunan Business Plan Dago",
+    "body_id": "Mulai menyusun laporan business plan yang dibutuhkan Dago Engineering. Aku membuat kerangka dokumen dan mencatat bagian yang perlu dikembangkan agar isi laporan bisa disusun secara bertahap."
+  },
+  {
+    "id": 93,
+    "date": "2026-12-27",
+    "title_id": "Penyusunan Business Plan Dago",
+    "body_id": "Mengembangkan bagian latar belakang dan tujuan business plan. Aku menata bahan yang sudah terkumpul supaya pembaca bisa mengikuti alasan penyusunan rencana sebelum masuk ke bagian pelaksanaannya."
+  },
+  {
+    "id": 94,
+    "date": "2026-12-28",
+    "title_id": "Penyusunan Business Plan Dago",
+    "body_id": "Melanjutkan draf business plan dengan menguraikan rencana kegiatan dan kebutuhan pendukungnya. Aku mencatat bagian yang masih perlu dilengkapi sambil merapikan susunan isi laporan."
+  },
+  {
+    "id": 95,
+    "date": "2026-12-30",
+    "title_id": "Penyusunan Business Plan Dago",
+    "body_id": "Membaca kembali draf business plan dari awal sampai akhir. Aku menyelaraskan istilah dan merapikan bagian yang berulang agar alurnya lebih mudah diikuti."
+  },
+  {
+    "id": 96,
+    "date": "2026-12-31",
+    "title_id": "Penyusunan Business Plan Dago",
+    "body_id": "Menutup periode magang dengan menyiapkan versi akhir laporan business plan untuk Dago Engineering. Aku memeriksa lagi kelengkapan isi dan format dokumen sebelum merapikan berkas akhir."
   }
 ]

@@ -30,6 +30,9 @@ const titleMap = {
   'Finalisasi dan Dokumentasi Dashboard': 'Dashboard Finalization and Documentation',
   'Persiapan Open House QoS Monitoring': 'QoS Monitoring Open House Preparation',
   'Open House Living Lab': 'Living Lab Open House',
+  'Penyusunan Laporan Akhir Magang': 'Final Internship Reports',
+  'Pembuatan Blog Magang': 'Internship Blog Development',
+  'Penyusunan Business Plan Dago': 'Business Plan Preparation for Dago',
   'Piket Rutin Living Lab': 'Regular Living Lab Duty'
 };
 
