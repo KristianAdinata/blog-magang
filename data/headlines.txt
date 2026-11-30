@@ -66,7 +66,7 @@ Menentukan Cara Mengukur Stabilitas Link|Defining How to Measure Link Stability
 Menghitung Rata-Rata, Minimum, dan Maksimum QoS|Calculating QoS Averages, Minimums, and Maximums
 Mengukur Variasi Data dengan Deviasi Standar|Measuring Variation with Standard Deviation
 Menemukan Link Paling Stabil dan Bermasalah|Finding the Most Stable and Problematic Links
-Menyatukan Analisis Stabilitas ke Dashboard|Integrating Stability Analysis into the Dashboard
+Merapikan Analisis Stabilitas dan Mendampingi Open House Mira|Refining the Stability Analysis and Accompanying Mira at the Open House
 Menguji Tiga Bagian Utama Dashboard|Testing the Dashboard's Three Main Sections
 Memvalidasi Dashboard terhadap Data Sumber|Validating the Dashboard Against Source Data
 Menguji Klasifikasi dan Menyempurnakan Dashboard|Testing Classification and Refining the Dashboard
@@ -79,3 +79,7 @@ Menuntaskan Dashboard dan Materi Laporan|Finalizing the Dashboard and Report Mat
 Menjalankan Piket Rutin Living Lab|Performing Regular Living Lab Duty
 Menjalankan Piket Rutin Living Lab|Performing Regular Living Lab Duty
 Menjalankan Piket Rutin Living Lab|Performing Regular Living Lab Duty
+Mendampingi Open House Juli|Accompanying Juli at the Open House
+Mendampingi Open House Ayuk|Accompanying Ayuk at the Open House
+Mendampingi Open House Dian|Accompanying Dian at the Open House
+Mendampingi Open House Bayu|Accompanying Bayu at the Open House

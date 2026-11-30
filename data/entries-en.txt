@@ -66,7 +66,7 @@ Studied methods for evaluating link stability from historical QoS data, Good/Fai
 Implemented average, minimum, and maximum QoS calculations for each Link ID to analyze link performance separately. As on every Tuesday, I also performed Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
 Implemented standard deviation calculations for each link and checked how variation related to communication stability.
 Developed methods for identifying the Most Stable Link and Most Problematic Link from historical data and classifications.
-Integrated Link Stability Analysis into the dashboard with information cards, indicators, and supporting details.
+I integrated Link Stability Analysis into the dashboard and adjusted the cards, indicators, and supporting details so the results could be read alongside the other monitoring components. I also accompanied Mira at the Living Lab open house that day.
 Tested all dashboard sections—Real-Time QoS Status, Link Stability Analysis, and QoS History—to identify needed refinements.
 Validated displayed data against the source, checking latency, jitter, packet loss, RSSI, timestamps, and Link IDs. As on every Tuesday, I also performed Living Lab duty by creating content, checking temperature, TDS, and pH, and completing the SOP checklist.
 Tested threshold-based classification with several QoS conditions, checked each parameter's category, and verified that the Worst Parameter Rule produced the expected link status. Based on those results, I also refined the dashboard layout by adjusting table sizes, component positions, status indicators, charts, and other interface elements so it would be cleaner and easier to use.
@@ -79,3 +79,7 @@ Finalized the dashboard, checked its fit with the monitoring requirements, and p
 Performed the regular Tuesday Living Lab duty by creating content, checking temperature, TDS, and pH in the hydroponic system and fish pond, and completing the SOP checklist.
 Performed the regular Tuesday Living Lab duty by creating content, checking temperature, TDS, and pH in the hydroponic system and fish pond, and completing the SOP checklist.
 Performed the regular Tuesday Living Lab duty by creating content, checking temperature, TDS, and pH in the hydroponic system and fish pond, and completing the SOP checklist.
+Accompanying Juli at the Living Lab open house.
+Accompanying Ayuk at the Living Lab open house.
+Accompanying Dian at the Living Lab open house.
+Accompanying Bayu at the Living Lab open house.

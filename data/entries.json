@@ -411,7 +411,7 @@
     "id": 69,
     "date": "2026-11-27",
     "title_id": "Implementasi Link Stability Analysis",
-    "body_id": "Mengintegrasikan hasil Link Stability Analysis ke dalam tampilan dashboard. Menyesuaikan bentuk kartu informasi, indikator, serta informasi pendukung agar hasil analisis dapat ditampilkan bersama dengan komponen monitoring lainnya."
+    "body_id": "Mengintegrasikan hasil Link Stability Analysis ke dalam tampilan dashboard. Aku menyesuaikan bentuk kartu informasi, indikator, dan keterangan pendukung agar hasil analisis bisa dibaca bersama komponen monitoring lainnya. Di hari yang sama, aku juga menemani Mira saat open house di Living Lab."
   },
   {
     "id": 70,
@@ -484,5 +484,29 @@
     "date": "2026-12-29",
     "title_id": "Piket Rutin Living Lab",
     "body_id": "Menjalankan piket rutin hari Selasa di Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, lalu mengisi checklist SOP."
+  },
+  {
+    "id": 82,
+    "date": "2026-12-04",
+    "title_id": "Open House Living Lab",
+    "body_id": "Mendampingi Juli saat open house di Living Lab."
+  },
+  {
+    "id": 83,
+    "date": "2026-12-11",
+    "title_id": "Open House Living Lab",
+    "body_id": "Menemani Ayuk saat open house di Living Lab."
+  },
+  {
+    "id": 84,
+    "date": "2026-12-18",
+    "title_id": "Open House Living Lab",
+    "body_id": "Mendampingi Dian saat open house di Living Lab."
+  },
+  {
+    "id": 85,
+    "date": "2026-12-25",
+    "title_id": "Open House Living Lab",
+    "body_id": "Menemani Bayu saat open house di Living Lab."
   }
 ]
