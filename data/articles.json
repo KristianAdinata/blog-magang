@@ -361,5 +361,57 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "dua-ujian-magang",
+    "cover_media_id": "ujian-magang-dago-dec14",
+    "date": "2026-12-18",
+    "entry_ids": [86, 84],
+    "category_id": "Ujian magang",
+    "category_en": "Internship examinations",
+    "headline_id": "Dua ujian magang, satu cerita jaringan",
+    "headline_en": "Two internship examinations, one network story",
+    "summary_id": "Dari ujian bersama mentor Dago pada 14 Desember hingga pembahasan blog dan laporan akhir bersama dosen pembimbing pada 18 Desember.",
+    "summary_en": "From the examination with my Dago mentor on 14 December to discussing my blog and final report with my academic supervisor on 18 December.",
+    "lead_id": "Menjelang akhir magang, aku mendapat dua kesempatan untuk menceritakan pekerjaan yang selama ini kulakukan di Living Lab. Pada 14 Desember aku mengikuti ujian bersama Tim Jaringan dan mentor magang di Dago Engineering. Empat hari kemudian, aku mengikuti ujian bersama dosen pembimbing. Topiknya berbeda, tetapi keduanya kembali pada perjalanan yang sama: membangun jaringan multi-hop, memahami data QoS, dan menjelaskan hasilnya kepada orang lain.",
+    "lead_en": "Near the end of my internship, I had two opportunities to explain the work I had done at the Living Lab. On 14 December, I took an examination with the Network Team and my internship mentor at Dago Engineering. Four days later, I took another with my academic supervisor. The discussions had different focuses, but both returned to the same journey: building a multi-hop network, understanding its QoS data, and explaining the result to others.",
+    "sections": [
+      {
+        "heading_id": "Di Dago, membahas kerja Tim Jaringan",
+        "heading_en": "At Dago, discussing the Network Team's work",
+        "paragraphs_id": [
+          "Pada 14 Desember, aku dan Tim Jaringan menjalani ujian magang di kantor PT. Dago Engineering bersama mentor magangku, Ibu Komang Ari Widani, S.Kom., M.TI. Foto di bagian ini diambil pada sesi tersebut. Kami berfokus pada business plan jaringan dan laporan Tim Jaringan, dua dokumen yang merangkum pekerjaan dan arah pengembangan jaringan di Living Lab.",
+          "Aku menjelaskan bagian QoS Monitoring yang kukerjakan: data dari jaringan ESP32 multi-hop diolah menjadi dashboard yang menunjukkan kualitas setiap link sebagai hijau, kuning, atau merah. Saat membahas laporan dan business plan, aku kembali melihat pentingnya menghubungkan hasil pengujian dengan penjelasan yang runtut. Pekerjaan di lab akhirnya bisa dibaca sebagai cerita kerja tim yang utuh."
+        ],
+        "paragraphs_en": [
+          "On 14 December, the Network Team and I took our internship examination at the PT. Dago Engineering office with my mentor, Ibu Komang Ari Widani, S.Kom., M.TI. The photo in this section was taken during that session. We focused on the network business plan and the Network Team report, two documents that bring together our work and the network's direction at the Living Lab.",
+          "I explained my part in QoS Monitoring: data from the ESP32 multi-hop network became a dashboard that shows each link's quality in green, yellow, or red. Discussing the report and business plan reminded me why test results need a clear explanation. The work in the lab could finally be read as one connected team story."
+        ]
+      },
+      {
+        "heading_id": "Bersama dosen pembimbing, melihat perjalanan magangku",
+        "heading_en": "With my academic supervisor, looking back on my internship",
+        "paragraphs_id": [
+          "Pada 18 Desember, aku mengikuti ujian magang bersama dosen pembimbingku, Dr. Putu Hendra Suputra, S.Kom., M.Cs. Kali ini pembahasannya mencakup blog magang, laporan akhir, dan pekerjaan yang kulakukan selama magang. Aku menceritakan proses dari pengujian jaringan sampai pengembangan dashboard, sekaligus bagaimana setiap tahap kucatat dalam arsip harian dan laporan.",
+          "Blog membantuku menunjukkan urutan kegiatan, termasuk hambatan saat menguji node dan saat mengubah data QoS menjadi tampilan yang mudah dibaca. Laporan akhir merangkum proses itu secara lebih formal. Ujian ini menjadi kesempatan untuk menjelaskan hubungan antara keduanya dan pekerjaan nyata yang kulakukan di Living Lab."
+        ],
+        "paragraphs_en": [
+          "On 18 December, I took my internship examination with my academic supervisor, Dr. Putu Hendra Suputra, S.Kom., M.Cs. This discussion covered my internship blog, final report, and the work I had done during the internship. I described the path from network testing to dashboard development and how I recorded each stage in my daily archive and report.",
+          "The blog helped me show the sequence of activities, including the difficulties of testing nodes and turning QoS data into a readable display. The final report presented the process more formally. This examination gave me a chance to explain how both documents relate to the work I did at the Living Lab."
+        ]
+      },
+      {
+        "heading_id": "Dua sudut pandang pada proyek yang sama",
+        "heading_en": "Two perspectives on the same project",
+        "paragraphs_id": [
+          "Pembahasan di Dago menyoroti hasil kerja Tim Jaringan dan cara hasil itu disusun dalam laporan serta business plan. Pembahasan bersama dosen pembimbing menyoroti proses belajarku, dokumentasi di blog, dan laporan akhir magang. Keduanya membuatku kembali menelusuri keputusan kecil yang mengantar proyek dari rangkaian node ke dashboard QoS Monitoring.",
+          "Dari dua ujian ini, aku belajar bahwa membangun sistem juga berarti mampu menjelaskan cara kerjanya, alasan di balik keputusan teknis, dan manfaat hasilnya. Foto ujian di Dago menjadi pengingat salah satu momen ketika pekerjaan yang selama ini kami lakukan akhirnya dibicarakan bersama di satu meja."
+        ],
+        "paragraphs_en": [
+          "The discussion at Dago focused on the Network Team's work and how it was presented in the report and business plan. The discussion with my academic supervisor focused on my learning process, the blog, and my final internship report. Both brought me back to the small decisions that carried the project from a set of nodes to a QoS Monitoring dashboard.",
+          "These examinations reminded me that building a system also means being able to explain how it works, why technical decisions were made, and what the result is useful for. The photo from Dago captures one of the moments when we finally discussed the work we had been doing together around one table."
+        ]
+      }
+    ]
   }
 ]

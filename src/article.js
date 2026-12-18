@@ -16,7 +16,8 @@ const chapterCovers = {
   'living-lab-lebih-dari-kode':['water-quality','lettuce-visit','open-house-oct'],
   'merancang-dashboard-qos':['proposal','correct-topology','qos-test'],
   'tiga-bagian-dashboard':['dashboard-nov07','qos-link-status','qos-history'],
-  'dari-data-menjadi-dashboard':['dashboard-nov07','qos-link-status','qos-history','dashboard-nov07','qos-test']
+  'dari-data-menjadi-dashboard':['dashboard-nov07','qos-link-status','qos-history','dashboard-nov07','qos-test'],
+  'dua-ujian-magang':['ujian-magang-dago-dec14']
 };
 let lang = document.documentElement.dataset.articleLang || getLang();
 if (document.documentElement.dataset.articleLang) setLang(lang);

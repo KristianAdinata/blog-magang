@@ -44,6 +44,8 @@ const titleMap = {
   'Menyelesaikan Dashboard QoS Monitoring': 'Completing the QoS Monitoring Dashboard',
   'Menulis Bagian Pelaksanaan Magang': 'Writing the Internship Implementation Section',
   'Ujian Magang di PT. Dago Engineering': 'Internship Examination at PT. Dago Engineering',
+  'Ujian Magang di Dago Engineering': 'Internship Examination at Dago Engineering',
+  'Ujian Magang dengan Dosen Pembimbing': 'Internship Examination with My Academic Supervisor',
   'Menata Arsip Harian Blog': 'Organizing the Blog Daily Archive',
   'Menulis Bagian Pelaksanaan Business Plan': 'Writing the Business Plan Implementation Section',
   'Mendampingi Open House Juli': "Supporting Juli's Open House",

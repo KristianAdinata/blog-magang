@@ -470,8 +470,8 @@
   {
     "id": 79,
     "date": "2026-12-15",
-    "title_id": "Ujian Magang di PT. Dago Engineering",
-    "body_id": "Pada 15 Desember, aku menjalani ujian magang di kantor PT. Dago Engineering bersama mentorku, Ibu Komang Ari Widani, dan teman-teman Tim Jaringan. Kami menelusuri kembali pekerjaan selama magang, dari membangun jaringan ESP32 multi-hop dan menguji QoS hingga membuat dashboard yang menampilkan kualitas setiap link. Fokus diskusi kami adalah business plan jaringan dan laporan Tim Jaringan: bagaimana hasil teknis yang kami kerjakan dirangkum dengan jelas dan dapat dimanfaatkan lebih lanjut. Aku menjelaskan kontribusiku pada QoS Monitoring, lalu bersama tim membahas hubungan antara temuan di Living Lab dan isi kedua dokumen itu. Momen ini membuat perjalanan proyek terasa lebih utuh: sistem yang kami bangun juga perlu dijelaskan secara runtut dan dapat dipertanggungjawabkan. Setelah ujian, aku melanjutkan laporan akhir magang. Karena hari Selasa, aku juga menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, lalu mengisi checklist SOP."
+    "title_id": "Menulis Bagian Pelaksanaan Magang",
+    "body_id": "Aku menulis bagian pelaksanaan magang dengan merangkai proses pengujian jaringan ESP32 multi-hop hingga pengembangan dashboard QoS Monitoring. Hubungan antara sistem jaringan dan dashboard kujelaskan secara runtut. Karena hari Selasa, aku juga menjalankan piket Living Lab dengan membuat konten, mengecek suhu, TDS, dan pH pada hidroponik serta kolam ikan, lalu mengisi checklist SOP."
   },
   {
     "id": 80,
@@ -500,8 +500,8 @@
   {
     "id": 84,
     "date": "2026-12-18",
-    "title_id": "Finalisasi Laporan dan Open House Dian",
-    "body_id": "Aku membaca ulang laporan akhir magang dan laporan untuk Dago Engineering. Format, keterangan gambar, serta lampiran kuperiksa dan kurapikan. Pada hari yang sama, aku juga mendampingi Dian saat mengadakan open house di Living Lab."
+    "title_id": "Ujian Magang dengan Dosen Pembimbing",
+    "body_id": "Aku mengikuti ujian magang bersama dosen pembimbingku, Dr. Putu Hendra Suputra, S.Kom., M.Cs. Dalam sesi ini kami membahas blog magang, laporan akhir, dan berbagai pekerjaan yang kulakukan selama magang di Living Lab bersama Dago Engineering. Aku menceritakan proses membangun jaringan ESP32 multi-hop dan dashboard QoS Monitoring, termasuk bagaimana hasilnya kucatat dalam blog dan laporan. Pada hari yang sama, aku membaca ulang laporan akhir untuk kampus dan Dago serta mendampingi Dian saat mengadakan open house di Living Lab."
   },
   {
     "id": 85,
@@ -512,8 +512,8 @@
   {
     "id": 86,
     "date": "2026-12-14",
-    "title_id": "Menyusun Kerangka Laporan Akhir",
-    "body_id": "Aku menyusun kerangka dua laporan akhir, yaitu laporan untuk kampus dan laporan untuk Dago Engineering. Catatan kegiatan, foto, topologi, serta tangkapan layar dashboard kukumpulkan dan kupilah sebagai bahan untuk masing-masing laporan."
+    "title_id": "Ujian Magang di Dago Engineering",
+    "body_id": "Pada 14 Desember, aku dan Tim Jaringan menjalani ujian magang di kantor PT. Dago Engineering bersama mentor magangku, Ibu Komang Ari Widani. Fokus pembahasan kami adalah business plan jaringan dan laporan Tim Jaringan. Aku menjelaskan kontribusiku pada QoS Monitoring, mulai dari pengujian jaringan ESP32 multi-hop sampai dashboard yang menampilkan kualitas setiap link. Diskusi ini membantuku melihat bagaimana pekerjaan teknis kami dirangkum menjadi laporan dan arah pengembangan jaringan. Di hari yang sama, aku juga mulai menyusun kerangka laporan akhir untuk kampus dan Dago dengan memilah catatan kegiatan, foto, topologi, serta tangkapan layar dashboard."
   },
   {
     "id": 87,

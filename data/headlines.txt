@@ -76,14 +76,14 @@ Merapikan Struktur Kode Dashboard|Cleaning Up the Dashboard Code
 Menulis Panduan Penggunaan Dashboard|Writing the Dashboard User Guide
 Menyimulasikan Alur Penggunaan Dashboard|Simulating the Dashboard Workflow
 Menuntaskan Dashboard dan Materi Laporan|Finalizing the Dashboard and Report Materials
-Ujian Magang: Dari Jaringan ke Business Plan|Internship Examination: From Network to Business Plan
+Menulis Proses Proyek dan Piket Living Lab|Writing About the Project and Taking Lab Duty
 Menata Arsip Blog dan Piket Living Lab|Organizing the Blog Archive and Taking Lab Duty
 Menyusun Tahapan Business Plan dan Piket Living Lab|Planning the Implementation Steps and Taking Lab Duty
 Mendampingi Open House Juli|Accompanying Juli at the Open House
 Mendampingi Open House Ayuk|Accompanying Ayuk at the Open House
-Merapikan Laporan Akhir dan Mendampingi Open House Dian|Reviewing the Final Reports and Accompanying Dian at the Open House
+Ujian dengan Dosen Pembimbing dan Open House Dian|Examination with My Supervisor and Dian’s Open House
 Meninjau Blog dan Mendampingi Open House Bayu|Reviewing the Blog and Accompanying Bayu at the Open House
-Menyiapkan Kerangka Laporan Akhir Magang dan Dago|Outlining the Final Reports for My University and Dago
+Ujian Tim Jaringan di Dago|The Network Team Examination at Dago
 Menuliskan Hasil Proyek QoS Monitoring|Writing Up the QoS Monitoring Results
 Menyusun Laporan Akhir untuk Dago Engineering|Preparing the Final Report for Dago Engineering
 Memulai Blog dari Catatan Magang|Building the Blog from My Internship Notes
