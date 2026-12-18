@@ -76,7 +76,7 @@ Merapikan Struktur Kode Dashboard|Cleaning Up the Dashboard Code
 Menulis Panduan Penggunaan Dashboard|Writing the Dashboard User Guide
 Menyimulasikan Alur Penggunaan Dashboard|Simulating the Dashboard Workflow
 Menuntaskan Dashboard dan Materi Laporan|Finalizing the Dashboard and Report Materials
-Menulis Proses Proyek dan Piket Living Lab|Writing About the Project and Taking Lab Duty
+Ujian Magang dan Cerita Proyek di Dago|Internship Examination and Project Story at Dago
 Menata Arsip Blog dan Piket Living Lab|Organizing the Blog Archive and Taking Lab Duty
 Menyusun Tahapan Business Plan dan Piket Living Lab|Planning the Implementation Steps and Taking Lab Duty
 Mendampingi Open House Juli|Accompanying Juli at the Open House

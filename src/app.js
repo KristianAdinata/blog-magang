@@ -262,7 +262,7 @@ byId('gallery-more').addEventListener('click',()=>{galleryShown+=9;renderGallery
 byId('gallery-feature').addEventListener('click',()=>{
   galleryFilter='all';
   renderGallery();
-  galleryIndex=galleryVisible.findIndex(item=>item.id==='lab-opening');
+  galleryIndex=galleryVisible.findIndex(item=>item.id==='ujian-magang-dago-dec15');
   updateGalleryDialog();
   byId('media-dialog').showModal();
 });
